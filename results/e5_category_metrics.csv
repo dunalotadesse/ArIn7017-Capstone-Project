@@ -1,0 +1,4 @@
+﻿expected_category,Queries,Recall_at_1,Recall_at_3,Recall_at_10,MRR_at_10,nDCG_at_5
+MALARIA,320,59.06,83.12,94.38,71.62,75.01
+MATERNAL_HEALTH,320,44.38,73.12,90.31,60.07,64.23
+NUTRITION,320,40.0,68.12,80.94,54.96,58.59

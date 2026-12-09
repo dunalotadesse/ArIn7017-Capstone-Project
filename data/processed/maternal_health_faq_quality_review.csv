@@ -1,0 +1,41 @@
+﻿faq_id,language_clarity,answer_relevance,factual_accuracy,medical_safety,source_traceability,reviewer_comment,review_status
+MAT001,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT002,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT003,PASS,PASS,PENDING,PENDING,PENDING,Verify eight-contact recommendation against the national guideline.,IN_REVIEW
+MAT004,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT005,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT006,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT007,PASS,PASS,PENDING,PENDING,PENDING,Verify additional daily meal recommendation against the national guideline.,IN_REVIEW
+MAT008,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT009,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT010,PASS,PASS,PENDING,PENDING,PENDING,Verify physical activity guidance and contraindications.,IN_REVIEW
+MAT011,PASS,PASS,PENDING,PENDING,PENDING,High-risk answer; requires qualified clinical review.,IN_REVIEW
+MAT012,PASS,PASS,PENDING,PENDING,PENDING,High-risk answer; requires qualified clinical review.,IN_REVIEW
+MAT013,PASS,PASS,PENDING,PENDING,PENDING,High-risk answer; requires qualified clinical review.,IN_REVIEW
+MAT014,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT015,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT016,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT017,PASS,PASS,PENDING,PENDING,PENDING,Postnatal contact schedule updated; verify against WHO guidance.,IN_REVIEW
+MAT018,PASS,PASS,PENDING,PENDING,PENDING,High-risk answer; requires qualified clinical review.,IN_REVIEW
+MAT019,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT020,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT021,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT022,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT023,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT024,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT025,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT026,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT027,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT028,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT029,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT030,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT031,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT032,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT033,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT034,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT035,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT036,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT037,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT038,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT039,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT040,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING

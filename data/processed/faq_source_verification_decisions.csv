@@ -1,0 +1,5 @@
+﻿faq_id,verified_source_ids,verification_decision,evidence_note,remaining_review
+MAT028,SRC016;SRC018,RETAIN_PROVISIONALLY,"WHO guidance supports breastfeeding counselling, positioning, attachment assessment and advice for nipple pain.",Clinical and Amharic content review required.
+MAT029,SRC016;SRC018,RETAIN_PROVISIONALLY,WHO guidance supports positioning and attachment; EENC guidance explicitly describes signs of good attachment.,Clinical and Amharic terminology review required.
+MAT030,SRC012;SRC017,RETAIN_PROVISIONALLY,"Sources discuss breast engorgement, breastfeeding support and breast infection symptoms. Their currency and exact management recommendations require further review.",Verify current national clinical guidance before public use. Do not use historical treatment protocols as current advice.
+NUT033,SRC014,RETAIN_PROVISIONALLY,"WHO 2025 anaemia fact sheet supports iron, folate and vitamin B12 deficiencies as possible nutritional causes.",Clinical and Amharic content review required.

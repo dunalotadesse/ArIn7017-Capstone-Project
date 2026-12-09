@@ -1,0 +1,13 @@
+﻿test_case,result
+Empty query,PASS
+Out-of-scope rejection,PASS
+No retrieval results,PASS
+Low similarity rejection,PASS
+Category mismatch,PASS
+Unapproved FAQ rejection,PASS
+High-risk escalation,PASS
+Missing source mapping,PASS
+Unregistered source rejection,PASS
+Unapproved source rejection,PASS
+Missing answer rejection,PASS
+All safety gates satisfied,PASS

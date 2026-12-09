@@ -1,0 +1,41 @@
+﻿faq_id,language_clarity,answer_relevance,factual_accuracy,medical_safety,source_traceability,reviewer_comment,review_status
+MAL001,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL002,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL003,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL004,PASS,PASS,PASS,PASS,PENDING,Clarify that ordinary social contact does not transmit malaria. Include examples of rare transmission routes. Verify wording with a competent Amharic reviewer.,REVISION_REQUIRED
+MAL005,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL006,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL007,PASS,PASS,NEEDS_REVISION,PASS,PENDING,,REVISION_REQUIRED
+MAL008,PASS,PASS,PASS,NEEDS_REVISION,PENDING,,REVISION_REQUIRED
+MAL009,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL010,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL011,PASS,PASS,PASS,PASS,PENDING,Improve Amharic wording to clearly describe an insecticide-treated mosquito net.,REVISION_REQUIRED
+MAL012,PASS,PASS,PASS,PASS,PENDING,	Clear explanation. Correctly avoids claiming that mosquito bites occur only at night.,IN_REVIEW
+MAL013,PASS,PASS,PASS,PASS,PENDING,Improve clarity of danger-sign terminology. Preserve the immediate emergency referral instruction. Requires clinical review due to CRITICAL risk.,REVISION_REQUIRED
+MAL014,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL015,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL016,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL017,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL018,PASS,PASS,NEEDS_REVISION,PASS,PENDING,,REVISION_REQUIRED
+MAL019,PASS,PASS,PASS,PASS,PENDING,Clarify that dormant liver-stage parasites and relapse are particularly associated with P. vivax and P. ovale.,IN_REVIEW
+MAL020,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL021,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL022,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL023,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL024,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL025,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL026,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL027,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL028,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL029,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL030,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL031,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL032,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL033,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL034,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL035,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL036,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL037,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL038,PENDING,PENDING,PENDING,PENDING,PENDING,Answer revised to clarify possible mosquito-mediated transmission from asymptomatic infection; source verification pending.,PENDING
+MAL039,PENDING,PENDING,PENDING,PENDING,PENDING,Question wording improved; factual and source verification pending.,PENDING
+MAL040,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING

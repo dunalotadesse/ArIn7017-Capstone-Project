@@ -1,0 +1,133 @@
+﻿faq_id,category,risk_level,source_id,document_title,organization,source_domain,source_review_status,source_reference_valid
+MAL001,MALARIA,LOW,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL002,MALARIA,LOW,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL003,MALARIA,LOW,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL004,MALARIA,LOW,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL005,MALARIA,MEDIUM,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL006,MALARIA,MEDIUM,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL007,MALARIA,MEDIUM,SRC010,Malaria Diagnostic Testing,World Health Organization,Malaria,Pending review,True
+MAL008,MALARIA,MEDIUM,SRC010,Malaria Diagnostic Testing,World Health Organization,Malaria,Pending review,True
+MAL009,MALARIA,MEDIUM,SRC010,Malaria Diagnostic Testing,World Health Organization,Malaria,Pending review,True
+MAL010,MALARIA,MEDIUM,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL011,MALARIA,LOW,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL012,MALARIA,MEDIUM,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL013,MALARIA,CRITICAL,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL014,MALARIA,HIGH,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL015,MALARIA,MEDIUM,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL016,MALARIA,HIGH,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL017,MALARIA,HIGH,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL018,MALARIA,MEDIUM,SRC010,Malaria Diagnostic Testing,World Health Organization,Malaria,Pending review,True
+MAL019,MALARIA,MEDIUM,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL020,MALARIA,HIGH,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL021,MALARIA,LOW,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL022,MALARIA,LOW,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL023,MALARIA,MEDIUM,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL024,MALARIA,LOW,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL025,MALARIA,LOW,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL026,MALARIA,MEDIUM,SRC010,Malaria Diagnostic Testing,World Health Organization,Malaria,Pending review,True
+MAL027,MALARIA,MEDIUM,SRC010,Malaria Diagnostic Testing,World Health Organization,Malaria,Pending review,True
+MAL028,MALARIA,LOW,SRC010,Malaria Diagnostic Testing,World Health Organization,Malaria,Pending review,True
+MAL029,MALARIA,MEDIUM,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL030,MALARIA,MEDIUM,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL031,MALARIA,MEDIUM,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL032,MALARIA,HIGH,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL033,MALARIA,HIGH,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL034,MALARIA,HIGH,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL035,MALARIA,MEDIUM,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL036,MALARIA,LOW,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL037,MALARIA,MEDIUM,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL038,MALARIA,MEDIUM,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+MAL039,MALARIA,MEDIUM,SRC009,Malaria Fact Sheet,World Health Organization,Malaria,Pending review,True
+MAL040,MALARIA,LOW,SRC002,WHO Guidelines for Malaria,World Health Organization,Malaria,Pending review,True
+NUT001,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT002,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT003,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT004,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT005,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT006,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT007,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT008,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT009,NUTRITION,MEDIUM,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT010,NUTRITION,MEDIUM,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT011,NUTRITION,LOW,SRC005,Infant and Young Child Feeding,World Health Organization,Nutrition,Pending review,True
+NUT012,NUTRITION,MEDIUM,SRC005,Infant and Young Child Feeding,World Health Organization,Nutrition,Pending review,True
+NUT013,NUTRITION,MEDIUM,SRC005,Infant and Young Child Feeding,World Health Organization,Nutrition,Pending review,True
+NUT014,NUTRITION,MEDIUM,SRC005,Infant and Young Child Feeding,World Health Organization,Nutrition,Pending review,True
+NUT015,NUTRITION,MEDIUM,SRC005,Infant and Young Child Feeding,World Health Organization,Nutrition,Pending review,True
+NUT016,NUTRITION,MEDIUM,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT017,NUTRITION,HIGH,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+NUT018,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT019,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT020,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT021,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT022,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT023,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT024,NUTRITION,MEDIUM,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT025,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT026,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT027,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT028,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT029,NUTRITION,MEDIUM,SRC005,Infant and Young Child Feeding,World Health Organization,Nutrition,Pending review,True
+NUT030,NUTRITION,MEDIUM,SRC005,Infant and Young Child Feeding,World Health Organization,Nutrition,Pending review,True
+NUT031,NUTRITION,MEDIUM,SRC005,Infant and Young Child Feeding,World Health Organization,Nutrition,Pending review,True
+NUT032,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT033,NUTRITION,MEDIUM,SRC014,Anaemia Fact Sheet,World Health Organization,Nutrition,Pending review,True
+NUT034,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT035,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT036,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT037,NUTRITION,MEDIUM,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+NUT038,NUTRITION,MEDIUM,SRC005,Infant and Young Child Feeding,World Health Organization,Nutrition,Pending review,True
+NUT039,NUTRITION,HIGH,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+NUT039,NUTRITION,HIGH,SRC022,Food Allergy,National Health Service,Nutrition,CANDIDATE - PENDING CLINICAL REVIEW,True
+NUT039,NUTRITION,HIGH,SRC023,World Allergy Organization Anaphylaxis Guidance 2020,World Allergy Organization,Nutrition,CANDIDATE - PENDING CLINICAL REVIEW,True
+NUT040,NUTRITION,LOW,SRC004,Ethiopia Food-Based Dietary Guidelines,Ethiopian Public Health Institute,Nutrition,Pending review,True
+MAT001,MATERNAL_HEALTH,LOW,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT002,MATERNAL_HEALTH,MEDIUM,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT003,MATERNAL_HEALTH,MEDIUM,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT003,MATERNAL_HEALTH,MEDIUM,SRC015,"WHO Recommendations on Maternal Health: Guidelines Approved by the WHO Guidelines Review Committee, Second Edition",World Health Organization,Maternal Health,Pending review,True
+MAT004,MATERNAL_HEALTH,LOW,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT005,MATERNAL_HEALTH,MEDIUM,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT006,MATERNAL_HEALTH,LOW,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT007,MATERNAL_HEALTH,MEDIUM,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT008,MATERNAL_HEALTH,MEDIUM,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT009,MATERNAL_HEALTH,MEDIUM,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT010,MATERNAL_HEALTH,MEDIUM,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT010,MATERNAL_HEALTH,MEDIUM,SRC015,"WHO Recommendations on Maternal Health: Guidelines Approved by the WHO Guidelines Review Committee, Second Edition",World Health Organization,Maternal Health,Pending review,True
+MAT011,MATERNAL_HEALTH,HIGH,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT012,MATERNAL_HEALTH,HIGH,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT013,MATERNAL_HEALTH,HIGH,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT014,MATERNAL_HEALTH,MEDIUM,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT015,MATERNAL_HEALTH,MEDIUM,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT015,MATERNAL_HEALTH,MEDIUM,SRC015,"WHO Recommendations on Maternal Health: Guidelines Approved by the WHO Guidelines Review Committee, Second Edition",World Health Organization,Maternal Health,Pending review,True
+MAT016,MATERNAL_HEALTH,MEDIUM,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True
+MAT016,MATERNAL_HEALTH,MEDIUM,SRC015,"WHO Recommendations on Maternal Health: Guidelines Approved by the WHO Guidelines Review Committee, Second Edition",World Health Organization,Maternal Health,Pending review,True
+MAT017,MATERNAL_HEALTH,MEDIUM,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True
+MAT017,MATERNAL_HEALTH,MEDIUM,SRC015,"WHO Recommendations on Maternal Health: Guidelines Approved by the WHO Guidelines Review Committee, Second Edition",World Health Organization,Maternal Health,Pending review,True
+MAT018,MATERNAL_HEALTH,HIGH,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True
+MAT019,MATERNAL_HEALTH,MEDIUM,SRC005,Infant and Young Child Feeding,World Health Organization,Nutrition,Pending review,True
+MAT020,MATERNAL_HEALTH,MEDIUM,SRC005,Infant and Young Child Feeding,World Health Organization,Nutrition,Pending review,True
+MAT021,MATERNAL_HEALTH,MEDIUM,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT022,MATERNAL_HEALTH,LOW,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT023,MATERNAL_HEALTH,MEDIUM,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True
+MAT024,MATERNAL_HEALTH,LOW,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT025,MATERNAL_HEALTH,MEDIUM,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True
+MAT026,MATERNAL_HEALTH,MEDIUM,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True
+MAT027,MATERNAL_HEALTH,HIGH,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True
+MAT027,MATERNAL_HEALTH,HIGH,SRC020,Guide for Integration of Perinatal Mental Health in Maternal and Child Health Services,World Health Organization,Maternal Health,CANDIDATE - PENDING CLINICAL REVIEW,True
+MAT028,MATERNAL_HEALTH,MEDIUM,SRC016,Implementation Guidance on Counselling Women to Improve Breastfeeding Practices,World Health Organization and UNICEF,Maternal Health,Pending review,True
+MAT028,MATERNAL_HEALTH,MEDIUM,SRC018,Early Essential Newborn Care: Questions and Answers,World Health Organization,Maternal Health,Pending review,True
+MAT029,MATERNAL_HEALTH,MEDIUM,SRC016,Implementation Guidance on Counselling Women to Improve Breastfeeding Practices,World Health Organization and UNICEF,Maternal Health,Pending review,True
+MAT029,MATERNAL_HEALTH,MEDIUM,SRC018,Early Essential Newborn Care: Questions and Answers,World Health Organization,Maternal Health,Pending review,True
+MAT030,MATERNAL_HEALTH,MEDIUM,SRC012,Implementation Guide for 24 Hours Postnatal Care and Stay,Ethiopian Ministry of Health,Maternal Health,Pending currency and clinical review,True
+MAT030,MATERNAL_HEALTH,MEDIUM,SRC017,Postnatal Care Training Module: Breastfeeding Problems,Ethiopian Ministry of Health,Maternal Health,Pending currency and clinical review,True
+MAT031,MATERNAL_HEALTH,LOW,SRC005,Infant and Young Child Feeding,World Health Organization,Nutrition,Pending review,True
+MAT032,MATERNAL_HEALTH,LOW,SRC005,Infant and Young Child Feeding,World Health Organization,Nutrition,Pending review,True
+MAT033,MATERNAL_HEALTH,LOW,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True
+MAT034,MATERNAL_HEALTH,LOW,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True
+MAT035,MATERNAL_HEALTH,MEDIUM,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True
+MAT036,MATERNAL_HEALTH,HIGH,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True
+MAT037,MATERNAL_HEALTH,HIGH,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True
+MAT038,MATERNAL_HEALTH,HIGH,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True
+MAT039,MATERNAL_HEALTH,LOW,SRC003,National Antenatal Care Guideline,Ethiopian Ministry of Health,Maternal Health,Pending review,True
+MAT039,MATERNAL_HEALTH,LOW,SRC015,"WHO Recommendations on Maternal Health: Guidelines Approved by the WHO Guidelines Review Committee, Second Edition",World Health Organization,Maternal Health,Pending review,True
+MAT040,MATERNAL_HEALTH,LOW,SRC011,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,World Health Organization,Maternal Health,Pending review,True

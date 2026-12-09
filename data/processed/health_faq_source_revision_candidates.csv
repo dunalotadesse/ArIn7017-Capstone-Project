@@ -1,0 +1,121 @@
+﻿faq_id,category,question_am,answer_am,source_id,risk_level,review_status,proposed_source_ids,source_revision_status,source_verification_decision
+MAL001,MALARIA,ወባ ምንድን ነው?,ወባ በፕላዝሞዲየም (Plasmodium) ተውሳኮች የሚከሰት ተላላፊ በሽታ ነው። በአብዛኛው በተበከሉ ሴት አኖፌሌስ ትንኞች ንክሻ ይተላለፋል።,SRC009,LOW,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL002,MALARIA,ወባ በምን ምክንያት ይከሰታል?,ወባ በፕላዝሞዲየም የሚባሉ ጥቃቅን ተውሳኮች ይከሰታል። እነዚህ ተውሳኮች በተበከለች ሴት አኖፌሌስ ትንኝ ንክሻ ወደ ሰው ሊገቡ ይችላሉ።,SRC009,LOW,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL003,MALARIA,ወባ እንዴት ይተላለፋል?,ወባ በዋነኝነት በወባ ተውሳክ በተበከለች ሴት አኖፌሌስ ትንኝ ንክሻ ይተላለፋል።,SRC009,LOW,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL004,MALARIA,ወባ ከሰው ወደ ሰው ይተላለፋል?,ወባ በመጨባበጥ፣ በመተቃቀፍ ወይም በአንድ ላይ ምግብ በመመገብ ከሰው ወደ ሰው አይተላለፍም። በዋነኝነት በተበከለች ሴት አኖፌሌስ ትንኝ ንክሻ ይተላለፋል። አልፎ አልፎ በተበከለ ደም፣ በተበከሉ መርፌዎች ወይም ከእናት ወደ ልጅ ሊተላለፍ ይችላል።,SRC009,LOW,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL005,MALARIA,የወባ የመጀመሪያ ምልክቶች ምንድናቸው?,የወባ የመጀመሪያ ምልክቶች ትኩሳት፣ ራስ ምታት እና ብርድ ብርድ ማለት ሊሆኑ ይችላሉ። እነዚህ ምልክቶች ሌሎች በሽታዎችም ሊያስከትሏቸው ስለሚችሉ ምርመራ ማድረግ ያስፈልጋል።,SRC009,MEDIUM,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL006,MALARIA,ወባ ትኩሳት ያስከትላል?,አዎ። ትኩሳት ከወባ የተለመዱ ምልክቶች አንዱ ነው። ሆኖም ትኩሳት ብቻውን ወባን አያረጋግጥም፤ የጤና ባለሙያ ምርመራ ያስፈልጋል።,SRC009,MEDIUM,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL007,MALARIA,ወባ እንዴት ይመረመራል?,ወባ በደም ምርመራ ይረጋገጣል። ዋና ዋና የምርመራ ዘዴዎች በማይክሮስኮፕ የደም ምርመራ እና ፈጣን የወባ ምርመራ (RDT) ናቸው።,SRC010,MEDIUM,PENDING,SRC010,UNCHANGED,NOT_REVIEWED
+MAL008,MALARIA,የወባ ፈጣን ምርመራ ምንድን ነው?,ፈጣን የወባ ምርመራ (RDT) በደም ናሙና ውስጥ በወባ ተውሳክ የሚመነጩ አንቲጂኖችን በመለየት ውጤት የሚሰጥ የምርመራ ዘዴ ነው። ምርመራው በሰለጠነ የጤና ባለሙያ መከናወንና ውጤቱም በተገቢው መተርጎም አለበት።,SRC010,MEDIUM,PENDING,SRC010,UNCHANGED,NOT_REVIEWED
+MAL009,MALARIA,የወባ ምርመራ ለምን አስፈለገ?,የወባ ምርመራና የመድኃኒት ውሳኔ በጤና ባለሙያ መመራት አለበት። ከባድ የበሽታ ምልክቶች ካሉ ምርመራን በመጠበቅ ሳይዘገይ ወዲያውኑ የአስቸኳይ ሕክምና እርዳታ መፈለግ ያስፈልጋል።,SRC010,MEDIUM,PENDING,SRC010,UNCHANGED,NOT_REVIEWED
+MAL010,MALARIA,ወባን እንዴት መከላከል ይቻላል?,ወባን ለመከላከል በተገቢው መንገድ የተሰራ የትንኝ አጎበር መጠቀም፣ ከትንኝ ንክሻ መጠበቅ እና በአካባቢው የጤና ባለሥልጣናት የሚመከሩ የትንኝ ቁጥጥር እርምጃዎችን መከተል ይጠቅማል።,SRC009,MEDIUM,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL011,MALARIA,የወባ አጎበር ለምን ይጠቅማል?,በተገቢው ሁኔታ የተጠቀሙበት እና በፀረ-ትንኝ መድኃኒት የታከመ የትንኝ አጎበር ትንኞች እንዳይነክሱ በመከላከል ለወባ የመጋለጥ እድልን ይቀንሳል።,SRC009,LOW,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL012,MALARIA,ወባ በምሽት ብቻ ይተላለፋል?,ወባን የሚያስተላልፉ አኖፌሌስ ትንኞች ብዙውን ጊዜ ከምሽት እስከ ማለዳ ባለው ጊዜ ይነክሳሉ። ሆኖም የንክሻ ጊዜ እንደ ትንኙ ዓይነትና አካባቢ ሊለያይ ይችላል።,SRC009,MEDIUM,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL013,MALARIA,የወባ አደገኛ ምልክቶች ምንድናቸው?,ከባድ የወባ ምልክቶች የንቃተ ህሊና መዛባት፣ መንቀጥቀጥ፣ የመተንፈስ ችግር፣ ከፍተኛ ድካም፣ የዓይንና የቆዳ ቢጫ መሆን እና ያልተለመደ ደም መፍሰስ ሊያካትቱ ይችላሉ። እነዚህ ሲታዩ ወዲያውኑ የአስቸኳይ ሕክምና ያግኙ።,SRC002,CRITICAL,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL014,MALARIA,ወባ ሲጠረጠር ምን ማድረግ አለብን?,ወባ ከተጠረጠረ በተቻለ ፍጥነት ወደ ጤና ተቋም በመሄድ የደም ምርመራ ማድረግ እና የጤና ባለሙያውን ምክር መከተል ይገባል። ከባድ ምልክቶች ካሉ አስቸኳይ ሕክምና ያግኙ።,SRC002,HIGH,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL015,MALARIA,ወባ ሊድን ይችላል?,አዎ። ወባ በተገቢው ምርመራ እና በጤና ባለሙያ በሚወሰን ተገቢ ሕክምና ሊድን ይችላል። መድኃኒቱን በራስዎ አይምረጡ እና የታዘዘውን ሕክምና ይከተሉ።,SRC002,MEDIUM,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL016,MALARIA,ወባ በእርግዝና ወቅት አደገኛ ነው?,አዎ። ወባ በእርግዝና ወቅት ለእናትና ለሕፃኑ አደጋ ሊያስከትል ይችላል። እርጉዝ ሴት ወባ ከተጠረጠረባት ወዲያውኑ የጤና ባለሙያ ማማከር አለባት።,SRC002,HIGH,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL017,MALARIA,ወባ ለሕፃናት አደገኛ ነው?,አዎ። በተለይም ከአምስት ዓመት በታች ላሉ ሕፃናት ወባ ወደ ከባድ ሕመም ሊሸጋገር ይችላል። ሕፃኑ ትኩሳት ወይም ሌሎች የሕመም ምልክቶች ካሳየ በፍጥነት የጤና አገልግሎት ያግኙ።,SRC002,HIGH,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL018,MALARIA,ወባ በምን ዓይነት ምርመራ ይለያል?,ወባን ለመለየት በማይክሮስኮፕ የደም ስሚር ምርመራ ወይም ፈጣን የወባ ምርመራ (RDT) ይጠቀማሉ። የትኛው ምርመራ እንደሚያስፈልግ የጤና ባለሙያ ይወስናል።,SRC010,MEDIUM,PENDING,SRC010,UNCHANGED,NOT_REVIEWED
+MAL019,MALARIA,ወባ ከታከመ በኋላ እንደገና ሊመጣ ይችላል?,አዎ። በተለይም በፕላዝሞዲየም ቪቫክስ (Plasmodium vivax) እና ፕላዝሞዲየም ኦቫሌ (Plasmodium ovale) የወባ ዓይነቶች ውስጥ በጉበት ውስጥ ተኝተው የሚቆዩ የተውሳክ ደረጃዎች በኋላ እንደገና በመነቃቃት በሽታው እንዲደገም ሊያደርጉ ይችላሉ። እንደገና ምልክቶች ከታዩ የጤና ባለሙያን በማማከር ምርመራ ያድርጉ።,SRC002,MEDIUM,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL020,MALARIA,የወባ መከላከያ መድኃኒት ማን መጠቀም አለበት?,የወባ መከላከያ መድኃኒት አጠቃቀም እንደ ሰውየው የጤና ሁኔታ፣ የወባ ተጋላጭነት መጠን፣ ወደሚሄድበት አካባቢ የወባ ስርጭት እና የጤና መመሪያዎች ይወሰናል። መድኃኒቱን መጠቀም ያለበት በጤና ባለሙያ ምክር መሠረት ብቻ ነው።,SRC002,HIGH,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL021,MALARIA,ሁሉም የትንኝ ዓይነቶች ወባን ያስተላልፋሉ?,አይደሉም። ወባን የሚያስተላልፉት በወባ ተውሳክ የተበከሉ የሴት አኖፌሌስ ትንኞች ናቸው።,SRC009,LOW,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL022,MALARIA,የትንኝ አጎበር ወባን እንዴት ይከላከላል?,በትክክል የተጠቀሙበት እና በፀረ-ትንኝ መድኃኒት የታከመ አጎበር ትንኞች እንዳይነክሱ በመከላከል የወባ አደጋን ይቀንሳል።,SRC002,LOW,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL023,MALARIA,በቤት ውስጥ የሚረጭ ፀረ-ትንኝ መድኃኒት ለወባ መከላከል ይረዳል?,በተገቢው የጤና ፕሮግራም መሠረት በቤት ውስጥ የሚደረግ የፀረ-ትንኝ ርጭት የወባ ስርጭትን ለመቀነስ ይረዳል። ርጭቱ በሰለጠኑ ሰዎች መከናወንና የደህንነት መመሪያዎች መከተል አለባቸው።,SRC002,MEDIUM,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL024,MALARIA,በቤት አካባቢ የቆመ ውሃ መኖሩ ከወባ ጋር ግንኙነት አለው?,አዎ። አንዳንድ አኖፌሌስ ትንኞች በቆመ ውሃ ውስጥ ሊራቡ ይችላሉ። በአካባቢ ያለ የቆመ ውሃ ለመቆጣጠር ከአካባቢው የጤና ባለሙያዎች መመሪያ መከተል ይገባል።,SRC009,LOW,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL025,MALARIA,በወባ አካባቢ የሚኖር ሰው ትንኝ ንክሻን እንዴት መከላከል ይችላል?,በተገቢው ሁኔታ የተጠቀሙበትን የታከመ አጎበር መጠቀም፣ ትንኝ የሚነክስበትን ጊዜ ለመቀነስ ተገቢ ልብስ መልበስና የጤና ባለሙያዎችን የመከላከያ ምክር መከተል ይረዳል።,SRC002,LOW,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL026,MALARIA,ትኩሳት ብቻ ወባ መኖሩን ያረጋግጣል?,አይደለም። ትኩሳት የወባ ምልክት ሊሆን ቢችልም በሌሎች በሽታዎችም ይከሰታል። የወባ መኖርን ለማረጋገጥ ተገቢ የደም ምርመራ ያስፈልጋል።,SRC010,MEDIUM,PENDING,SRC010,UNCHANGED,NOT_REVIEWED
+MAL027,MALARIA,የወባ ምርመራ ኔጌቲቭ ከሆነ ግን ምልክቶች ከቀጠሉ ምን ማድረግ ይገባል?,የወባ ምርመራ ኔጌቲቭ ቢሆንም ምልክቶች ከቀጠሉ ወይም ከተባባሱ እንደገና የጤና ባለሙያን ማነጋገር ያስፈልጋል። ሌሎች የበሽታ ምክንያቶችም ሊኖሩ ይችላሉ።,SRC010,MEDIUM,PENDING,SRC010,UNCHANGED,NOT_REVIEWED
+MAL028,MALARIA,የወባ ምርመራ ከተደረገ በኋላ ውጤቱን ማን መተርጎም አለበት?,የወባ ምርመራ ውጤት በሰለጠነ የጤና ባለሙያ መተርጎም አለበት። የምርመራው ውጤት ከምልክቶችና ከሌሎች የጤና መረጃዎች ጋር መገምገም ያስፈልጋል።,SRC010,LOW,PENDING,SRC010,UNCHANGED,NOT_REVIEWED
+MAL029,MALARIA,ወባ እንዳለብኝ ከተረጋገጠ ሕክምና መቼ መጀመር አለብኝ?,ወባ መኖሩ ከተረጋገጠ በኋላ በተቻለ ፍጥነት የጤና ባለሙያን በማነጋገር ተገቢውን ሕክምና መጀመር ያስፈልጋል። የመድኃኒት ዓይነትና አጠቃቀም በጤና ባለሙያ መወሰን አለበት።,SRC002,MEDIUM,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL030,MALARIA,የወባ መድኃኒት ምልክቶች ከተቀነሱ በኋላ ማቆም ይቻላል?,አይገባም። የጤና ባለሙያው ያዘዘውን የመድኃኒት አጠቃቀምና የሕክምና ጊዜ መከተል ያስፈልጋል። ምልክቶች ቢቀንሱም መድኃኒቱን በራስ ፈቃድ ማቆም አይገባም።,SRC002,MEDIUM,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL031,MALARIA,የሌላ ሰውን የወባ መድኃኒት መውሰድ ይቻላል?,አይገባም። የመድኃኒት ምርጫና መጠን እንደ የወባ ዓይነት፣ የሰውየው ዕድሜና የጤና ሁኔታ ሊለያይ ይችላል። መድኃኒት ያለ የጤና ባለሙያ ምክር መውሰድ አይገባም።,SRC002,MEDIUM,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL032,MALARIA,ወባ ከባድ ሲሆን ምን ዓይነት ምልክቶች ይታያሉ?,ከባድ ወባ የንቃተ ህሊና መቀየር፣ መንቀጥቀጥ፣ የመተንፈስ ችግር፣ ከፍተኛ ድካም ወይም ሌሎች ከባድ የጤና ችግሮችን ሊያስከትል ይችላል። እነዚህ ሲታዩ ወዲያውኑ የአስቸኳይ ሕክምና እርዳታ ይፈልጉ።,SRC002,HIGH,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL033,MALARIA,ወባ በእርግዝና ወቅት ለምን አደገኛ ነው?,ወባ በእርግዝና ወቅት ለእናትና ለፅንሱ ከባድ የጤና አደጋ ሊያስከትል ይችላል። እርጉዝ ሴት የወባ ምልክቶች ካሏት ወዲያውኑ የጤና ተቋም ሄዳ ምርመራና ምክር ማግኘት አለባት።,SRC002,HIGH,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL034,MALARIA,ወባ በአምስት ዓመት በታች ባሉ ሕፃናት ላይ ለምን አስጊ ነው?,ከአምስት ዓመት በታች ያሉ ሕፃናት ለከባድ ወባ በተለይ ተጋላጭ ናቸው። ትኩሳት ወይም ሌሎች የወባ ምልክቶች ከታዩ በፍጥነት የጤና ተቋም መውሰድ ያስፈልጋል።,SRC002,HIGH,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL035,MALARIA,ወባ ከታከመ በኋላ እንደገና ሊያጋጥም ይችላል?,አዎ። አንዳንድ የወባ ዓይነቶች ከቀድሞ ኢንፌክሽን በኋላ እንደገና ሊከሰቱ ይችላሉ። እንደገና ምልክቶች ከታዩ የጤና ባለሙያን በማነጋገር ምርመራ ማድረግ ያስፈልጋል።,SRC002,MEDIUM,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL036,MALARIA,ወባ ከሰው ወደ ሰው በመጨባበጥ ወይም በመተቃቀፍ ይተላለፋል?,አይተላለፍም። ወባ በመጨባበጥ፣ በመተቃቀፍ ወይም ከወባ ታማሚ ጋር በአንድ ላይ ምግብ በመመገብ አይተላለፍም። በዋነኝነት በተበከለች ሴት አኖፌሌስ ትንኝ ንክሻ ይተላለፋል።,SRC009,LOW,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL037,MALARIA,ወባ በደም ልገሳ ሊተላለፍ ይችላል?,ወባ በተበከለ ደም ሊተላለፍ ይችላል። ስለዚህ የደም ልገሳና ደም ማስተላለፍ በተገቢው የጤና ተቋም የደህንነት ሂደቶች መከናወን አለባቸው።,SRC009,MEDIUM,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL038,MALARIA,ወባ የተያዘ ሰው ምልክቶች ሳይታዩበት በሽታውን ሊያስተላልፍ ይችላል?,አዎ። አንዳንድ የወባ ተሸካሚዎች ግልጽ ምልክቶች ሳይታዩባቸው በደማቸው ውስጥ የወባ ተውሳክ ሊኖር ይችላል። ተውሳኩን የያዙ ሰዎችን የሚነክሱ ትንኞች ተውሳኩን በመውሰድ ወደ ሌሎች ሰዎች ሊያስተላልፉ ይችላሉ።,SRC002,MEDIUM,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+MAL039,MALARIA,ወባ ሕክምና ካልተደረገለት ከባድ ሊሆን ይችላል?,አዎ። ወባ በተለይም በትክክል ምርመራና ሕክምና ካልተደረገለት ወደ ከባድ የጤና ችግር ሊያድግ ይችላል። ምልክቶች ሲታዩ በጊዜ የጤና እርዳታ መፈለግ አስፈላጊ ነው።,SRC009,MEDIUM,PENDING,SRC009,UNCHANGED,NOT_REVIEWED
+MAL040,MALARIA,ወባ መከላከል በትንኝ ንክሻ መከላከል ብቻ ይቻላል?,የትንኝ ንክሻን መከላከል ዋና የወባ መከላከያ ዘዴ ቢሆንም የጤና ባለሥልጣናት የሚያደርጉት የትንኝ ቁጥጥር፣ ተገቢ ምርመራና ፈጣን ሕክምናም የወባ ስርጭትን ለመቀነስ ያግዛሉ።,SRC002,LOW,PENDING,SRC002,UNCHANGED,NOT_REVIEWED
+NUT001,NUTRITION,ጤናማ አመጋገብ ምንድን ነው?,ጤናማ አመጋገብ ሰውነት የሚያስፈልጉትን ንጥረ ምግቦች በተመጣጣኝ መጠን ከተለያዩ ምግቦች ማግኘት ነው။,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT002,NUTRITION,ሚዛናዊ አመጋገብ ምንድን ነው?,ሚዛናዊ አመጋገብ አትክልት፣ ፍራፍሬ፣ ጥራጥሬ፣ እህል፣ የፕሮቲን ምንጮችና በተገቢው መጠን ጤናማ ቅባቶችን ያካትታል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT003,NUTRITION,ለሰውነታችን ምግብ ለምን ያስፈልጋል?,ምግብ ለሰውነት ኃይል ይሰጣል፣ ለእድገትና ለሕብረ ሕዋሳት ጥገና ይረዳል፣ የሰውነትንም መደበኛ ተግባር ይደግፋል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT004,NUTRITION,ፕሮቲን ምንድን ነው?,ፕሮቲን ለሰውነት እድገት፣ ለጡንቻና ለሕብረ ሕዋሳት ጥገና አስፈላጊ የሆነ ንጥረ ምግብ ነው። ከባቄላ፣ አተር፣ እንቁላል፣ ወተትና ሥጋ ሊገኝ ይችላል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT005,NUTRITION,ቫይታሚኖች ለምን ያስፈልጋሉ?,ቫይታሚኖች የሰውነትን መደበኛ ተግባር፣ እድገትና ጤና ለመጠበቅ የሚያስፈልጉ ንጥረ ምግቦች ናቸው።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT006,NUTRITION,የብረት ንጥረ ምግብ ለምን ያስፈልጋል?,ብረት ሰውነት ሄሞግሎቢንን እንዲያመነጭ ይረዳል። ሄሞግሎቢንም ኦክሲጅንን በደም ውስጥ ወደ ሰውነት ክፍሎች ያጓጉዛል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT007,NUTRITION,ውሃ መጠጣት ለምን አስፈለገ?,ውሃ የሰውነትን ሙቀት ለመቆጣጠር፣ ምግብን ለመፍጨትና የሰውነት ተግባራትን ለማስቀጠል ያስፈልጋል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT008,NUTRITION,የአትክልትና የፍራፍሬ ጥቅም ምንድን ነው?,አትክልትና ፍራፍሬ ቫይታሚኖችን፣ ማዕድናትንና ፋይበርን ይሰጣሉ፤ ጤናማ አመጋገብንም ይደግፋሉ።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT009,NUTRITION,የተመጣጠነ ምግብ እክል (Malnutrition) ምንድን ነው?,የተመጣጠነ ምግብ እክል ማለት ሰውነት ከሚያስፈልገው በታች ወይም ከሚያስፈልገው በላይ ንጥረ ምግቦችን ማግኘት ወይም በንጥረ ምግቦች መካከል ሚዛን አለመኖር ማለት ነው።,SRC004,MEDIUM,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT010,NUTRITION,የተመጣጠነ ምግብ እክል ምን ችግሮችን ሊያስከትል ይችላል?,የተመጣጠነ ምግብ እክል እንደ ዓይነቱና ክብደቱ የእድገት መዘግየትን፣ የሰውነት መከላከያ አቅም መቀነስን፣ ድካምን ወይም ከመጠን በላይ ክብደትን ሊያስከትል ይችላል።,SRC004,MEDIUM,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT011,NUTRITION,ጡት ማጥባት ለሕፃናት ምን ጥቅም አለው?,የእናት ጡት ወተት ለሕፃናት አስፈላጊ ንጥረ ምግቦችን ይሰጣል፣ ከበሽታዎችም ለመከላከል ይረዳል።,SRC005,LOW,PENDING,SRC005,UNCHANGED,NOT_REVIEWED
+NUT012,NUTRITION,ሕፃን ከተወለደ በኋላ መቼ ጡት ማጥባት መጀመር አለበት?,ሕፃን ከተወለደ በኋላ በመጀመሪያው ሰዓት ውስጥ ጡት ማጥባት መጀመር ይመከራል።,SRC005,MEDIUM,PENDING,SRC005,UNCHANGED,NOT_REVIEWED
+NUT013,NUTRITION,ሕፃን በመጀመሪያዎቹ ስድስት ወራት ምን ዓይነት አመጋገብ ማግኘት አለበት?,ሕፃናት በመጀመሪያዎቹ ስድስት ወራት የእናት ጡት ወተት ብቻ እንዲወስዱ ይመከራል፤ ከዚያ በኋላ ተጨማሪ ምግብ በመጀመር ጡት ማጥባትን መቀጠል ይገባል።,SRC005,MEDIUM,PENDING,SRC005,UNCHANGED,NOT_REVIEWED
+NUT014,NUTRITION,ተጨማሪ ምግብ ለሕፃናት መቼ መጀመር አለበት?,ሕፃናት ስድስት ወር ሲሞላቸው የእናት ጡት ወተትን እየተቀበሉ ተጨማሪ ምግብ መጀመር ይመከራል።,SRC005,MEDIUM,PENDING,SRC005,UNCHANGED,NOT_REVIEWED
+NUT015,NUTRITION,ለሕፃናት የሚዘጋጅ ተጨማሪ ምግብ ንጹህና ደህንነቱ የተጠበቀ እንዲሆን ምን ማድረግ አለብን?,ተጨማሪ ምግብ የተለያየ፣ ንጹህ፣ ደህንነቱ የተጠበቀና ለሕፃኑ ዕድሜ የሚስማማ መሆን አለበት።,SRC005,MEDIUM,PENDING,SRC005,UNCHANGED,NOT_REVIEWED
+NUT016,NUTRITION,እርጉዝ ሴቶች ለምን ጤናማ ምግብ መመገብ አለባቸው?,በእርግዝና ወቅት ጤናማና ተመጣጣኝ ምግብ መመገብ የእናትን ጤና ለመጠበቅና የፅንሱን እድገት ለመደገፍ ይረዳል።,SRC004,MEDIUM,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT017,NUTRITION,እርጉዝ ሴቶች የብረት እና ፎሊክ አሲድ አስፈላጊ የሆኑት ለምንድን ነው?,ብረትና ፎሊክ አሲድ በእርግዝና ወቅት ለእናትና ለፅንስ ጤና አስፈላጊ ናቸው። ተጨማሪ አጠቃቀማቸው በጤና ባለሙያ ምክር መሠረት መሆን አለበት።,SRC003,HIGH,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+NUT018,NUTRITION,ምግብን ከመመገብ በፊት እጅ መታጠብ ለምን አስፈለገ?,እጅን በሳሙናና በንጹህ ውሃ መታጠብ በእጅ ላይ ያሉ ተህዋሲያንን በመቀነስ በምግብ የሚተላለፉ በሽታዎችን ለመከላከል ይረዳል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT019,NUTRITION,ምግብን በደህና ማዘጋጀት ለምን ያስፈልጋል?,ምግብን በንጹህ ሁኔታ ማዘጋጀት፣ በትክክል ማብሰልና በደህና ማስቀመጥ በምግብ የሚተላለፉ በሽታዎችን ይቀንሳል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT020,NUTRITION,የምግብ ንጽህናን እንዴት መጠበቅ ይቻላል?,ፍራፍሬና አትክልትን በንጹህ ውሃ ማጠብ፣ ጥሬና የበሰለ ምግብን ለይቶ ማስቀመጥ፣ ምግብን በትክክል ማብሰልና በደህና ማስቀመጥ የምግብ ንጽህናን ይጠብቃል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT021,NUTRITION,የተለያዩ የምግብ ቡድኖችን መመገብ ለምን አስፈላጊ ነው?,የተለያዩ የምግብ ቡድኖችን መመገብ ሰውነት ለጤናና ለእድገት የሚያስፈልጉትን የተለያዩ ንጥረ ምግቦች እንዲያገኝ ይረዳል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT022,NUTRITION,በየቀኑ አትክልትና ፍራፍሬ መመገብ ምን ጥቅም አለው?,አትክልትና ፍራፍሬ ቫይታሚኖችን፣ ማዕድናትንና ፋይበርን ይሰጣሉ። በተመጣጠነ ምግብ ውስጥ መካተታቸው ለጤና ይጠቅማል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT023,NUTRITION,ውሃ ለሰውነታችን ለምን ያስፈልጋል?,ውሃ የሰውነትን ሙቀት ለመቆጣጠር፣ ምግብን ለማዋሃድና የሰውነት ተግባራትን ለማከናወን ያስፈልጋል። በቂና ንጹህ ውሃ መጠጣት አስፈላጊ ነው።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT024,NUTRITION,የመጠጥ ውሃን ደህንነት እንዴት መጠበቅ ይቻላል?,ውሃን ከብክለት በመጠበቅ፣ በንጹህና በተሸፈነ ዕቃ በማከማቸት እና በአካባቢው የጤና ባለሙያዎች የሚመከረውን የውሃ ማጣሪያ ወይም ማፍላት ዘዴ በመከተል ደህንነቱን መጠበቅ ይቻላል።,SRC004,MEDIUM,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT025,NUTRITION,የምግብ ንጽህናን መጠበቅ ለምን አስፈላጊ ነው?,የምግብ ንጽህናን መጠበቅ በተበከለ ምግብ ሊመጡ የሚችሉ በሽታዎችን የመከላከል እድል ይጨምራል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT026,NUTRITION,ምግብ ከማዘጋጀት በፊት ምን ማድረግ ይገባል?,ምግብ ከማዘጋጀት በፊት እጆችን በንጹህ ውሃና በሳሙና መታጠብ፣ የሚጠቀሙባቸውን ዕቃዎችና የምግብ ማዘጋጃ ቦታዎችን ማጽዳት ያስፈልጋል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT027,NUTRITION,ምግብን በትክክል ማብሰል ለምን ይጠቅማል?,ምግብን በትክክል ማብሰል በውስጡ ሊኖሩ የሚችሉ ጎጂ ተህዋሲያንን ለመግደልና ከምግብ የሚመጡ በሽታዎችን ለመቀነስ ይረዳል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT028,NUTRITION,በተለያዩ የምግብ ዓይነቶች መካከል ልዩነት ማድረግ ለምን ያስፈልጋል?,የተለያዩ ምግቦች የተለያዩ ንጥረ ምግቦችን ይይዛሉ። የምግብ ዓይነቶችን መቀያየር የተለያዩ ንጥረ ምግቦችን ለማግኘት ይረዳል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT029,NUTRITION,የህፃናት እድገትን በአመጋገብ እንዴት መደገፍ ይቻላል?,ሕፃናትን እንደ ዕድሜያቸው የሚስማማ የተለያየና በቂ ምግብ በመስጠት፣ ጡት ማጥባትን በመቀጠልና የጤና ባለሙያዎችን ምክር በመከተል እድገታቸውን መደገፍ ይቻላል።,SRC005,MEDIUM,PENDING,SRC005,UNCHANGED,NOT_REVIEWED
+NUT030,NUTRITION,የሕፃናት ተጨማሪ ምግብ መቼ መጀመር አለበት?,ሕፃናት በስድስት ወር ዕድሜያቸው አካባቢ ከጡት ወተት በተጨማሪ ተገቢ ተጨማሪ ምግብ መጀመር ያስፈልጋቸዋል። ጡት ማጥባትም መቀጠል አለበት።,SRC005,MEDIUM,PENDING,SRC005,UNCHANGED,NOT_REVIEWED
+NUT031,NUTRITION,ለሕፃናት ጤናማ እድገት የሚረዳ የተመጣጠነ ምግብ ምን መሆን አለበት?,ተጨማሪ ምግብ የተለያየ፣ ንጹህ፣ በቂና ከሕፃኑ ዕድሜና የመመገብ አቅም ጋር የሚስማማ መሆን አለበት።,SRC005,MEDIUM,PENDING,SRC005,UNCHANGED,NOT_REVIEWED
+NUT032,NUTRITION,የሕፃናትን እድገት በመደበኛነት መከታተል ለምን ያስፈልጋል?,የሕፃናትን ክብደትና እድገት በመደበኛነት መከታተል የእድገት ችግሮችን በጊዜ ለመለየትና ተገቢ ድጋፍ ለማግኘት ይረዳል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT033,NUTRITION,የደም ማነስ ከአመጋገብ ጋር ግንኙነት አለው?,የደም ማነስ ከብረት፣ ፎሌት ወይም ቫይታሚን B12 እጥረት ጋር ሊያያዝ ይችላል፤ ነገር ግን ሌሎች ምክንያቶችም አሉ። ትክክለኛውን ምክንያት ለማወቅ የጤና ምርመራ ያስፈልጋል።,SRC003,MEDIUM,PENDING,SRC014,PROVISIONAL_SOURCE_REVISION,RETAIN_PROVISIONALLY
+NUT034,NUTRITION,ብረት የያዙ ምግቦችን መመገብ ለምን ይጠቅማል?,ብረት ለደም ሄሞግሎቢን ምርትና ኦክስጅንን በሰውነት ውስጥ ለማጓጓዝ ያስፈልጋል። ብረት የያዙ ምግቦችን መመገብ የብረት እጥረትን ለመከላከል ይረዳል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT035,NUTRITION,ጨውን ከመጠን በላይ መጠቀም ምን ጉዳት አለው?,ከመጠን በላይ ጨው መጠቀም የደም ግፊትን ከፍ ሊያደርግ ይችላል። ጨውን በመጠኑ መጠቀምና የጤና ባለሙያዎችን ምክር መከተል ይጠቅማል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT036,NUTRITION,ከመጠን በላይ ስኳር ያላቸው መጠጦችን መጠጣት ምን ችግር ያመጣል?,በስኳር የበለጸጉ መጠጦችን በብዛት መጠጣት ከመጠን በላይ ኃይል እንዲገኝና የጥርስ ጉዳትን እንዲጨምር ሊያደርግ ይችላል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT037,NUTRITION,እርጉዝ ሴቶች በአመጋገብ ምን ማስታወስ አለባቸው?,በእርግዝና ወቅት የተለያዩና ንጥረ ምግቦች የበለጸጉ ምግቦችን መመገብ፣ ንጹህ ውሃ መጠጣትና የቅድመ ወሊድ ክትትል ማድረግ አስፈላጊ ነው።,SRC003,MEDIUM,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+NUT038,NUTRITION,ጡት የምታጠባ እናት በአመጋገብ ምን ማስታወስ አለባት?,ጡት የምታጠባ እናት በቂና የተለያዩ ምግቦችን መመገብና እንደ ጥማቷ ንጹህ ውሃ መጠጣት ይጠቅማል። ልዩ የጤና ችግር ካለ የጤና ባለሙያን ማማከር ያስፈልጋል።,SRC005,MEDIUM,PENDING,SRC005,UNCHANGED,NOT_REVIEWED
+NUT039,NUTRITION,የምግብ አለርጂ ምንድን ነው?,የምግብ አለርጂ ማለት የሰውነት መከላከያ ሥርዓት ለአንዳንድ ምግቦች በስህተት ከመጠን በላይ ምላሽ መስጠት ነው። ከባድ የአለርጂ ምልክቶች ካሉ ወዲያውኑ የአስቸኳይ ሕክምና እርዳታ መፈለግ ያስፈልጋል።,SRC004,HIGH,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+NUT040,NUTRITION,በአካባቢያችን የሚገኙ ምግቦችን በመጠቀም ጤናማ አመጋገብ ማድረግ ይቻላል?,አዎ። እንደ አካባቢው ተገኝነት ጤፍ፣ ጥራጥሬ፣ አትክልት፣ ፍራፍሬና ሌሎች ተመጣጣኝ ምግቦችን በማቀላቀል የተለያየና የተመጣጠነ አመጋገብ ማድረግ ይቻላል።,SRC004,LOW,PENDING,SRC004,UNCHANGED,NOT_REVIEWED
+MAT001,MATERNAL_HEALTH,የእርግዝና ክትትል (ANC) ምንድን ነው?,የእርግዝና ክትትል በእርግዝና ወቅት የእናትንና የፅንሱን ጤና ለመከታተል፣ ችግሮችን ቀድሞ ለመለየትና ተገቢውን የጤና ምክር ለማግኘት በጤና ተቋም የሚደረግ መደበኛ ክትትል ነው።,SRC003,LOW,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT002,MATERNAL_HEALTH,እርጉዝ ሴት የእርግዝና ክትትል መቼ መጀመር አለባት?,እርግዝና መኖሩ እንደተረጋገጠ በተቻለ ፍጥነት፣ በተለይም በመጀመሪያዎቹ 12 ሳምንታት ውስጥ የእርግዝና ክትትል መጀመር ይመከራል።,SRC003,MEDIUM,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT003,MATERNAL_HEALTH,በእርግዝና ወቅት ስንት ጊዜ የጤና ክትትል ማድረግ ያስፈልጋል?,ለተለመደ እርግዝና ቢያንስ ስምንት የጤና ባለሙያ ግንኙነቶች እንዲኖሩ ይመከራል። የክትትሉ ጊዜና ብዛት እንደ እናቷ የጤና ሁኔታ ሊለያይ ይችላል።,SRC003,MEDIUM,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT004,MATERNAL_HEALTH,የእርግዝና ክትትል ለምን አስፈላጊ ነው?,የእርግዝና ክትትል የእናትንና የፅንሱን ጤና ለመከታተል፣ የደም ግፊትንና ሌሎች የጤና ችግሮችን ቀድሞ ለመለየት፣ እንዲሁም ስለ አመጋገብና ደህንነት ምክር ለማግኘት ይረዳል።,SRC003,LOW,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT005,MATERNAL_HEALTH,በእርግዝና ክትትል ወቅት ምን ዓይነት ምርመራዎች ይደረጋሉ?,እንደ ክትትሉ ደረጃና የእናቷ ሁኔታ የደም ግፊት፣ ክብደት፣ የደም ናሙና፣ የሽንት ምርመራና የፅንሱ እድገት ሊመረመሩ ይችላሉ።,SRC003,MEDIUM,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT006,MATERNAL_HEALTH,እርጉዝ ሴት ምን ዓይነት ምግብ መመገብ አለባት?,እርጉዝ ሴት አትክልት፣ ፍራፍሬ፣ ጥራጥሬ፣ እህልና ፕሮቲን የያዙ የተለያዩ፣ ንጹህና ገንቢ ምግቦችን በተመጣጣኝ መጠን መመገብ ይገባል።,SRC003,LOW,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT007,MATERNAL_HEALTH,እርጉዝ ሴት በቀን ተጨማሪ ምግብ መመገብ ያስፈልጋታል?,የኢትዮጵያ ብሔራዊ የእርግዝና ክትትል መመሪያ በእርግዝና ወቅት ቢያንስ አንድ ተጨማሪ ገንቢና የተለያየ ምግብ በየቀኑ እንዲመገቡ ይመክራል።,SRC003,MEDIUM,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT008,MATERNAL_HEALTH,ብረትና ፎሊክ አሲድ ለእርጉዝ ሴቶች ለምን ያስፈልጋሉ?,ብረትና ፎሊክ አሲድ በእርግዝና ወቅት የእናትን የደም ጤና ለመጠበቅና የፅንሱን እድገት ለመደገፍ ያስፈልጋሉ። ተጨማሪ አጠቃቀማቸው በጤና ባለሙያ ምክር መሠረት መሆን አለበት።,SRC003,MEDIUM,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT009,MATERNAL_HEALTH,በእርግዝና ወቅት አልኮል፣ ሲጋራና ጫት መጠቀም ይመከራል?,በእርግዝና ወቅት አልኮልን፣ ሲጋራን፣ ጫትንና ሌሎች ጎጂ አደንዛዥ ንጥረ ነገሮችን መጠቀም መቆጠብ ያስፈልጋል። ከሲጋራ ጭስ መጋለጥንም መቀነስ ይገባል።,SRC003,MEDIUM,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT010,MATERNAL_HEALTH,እርጉዝ ሴት የአካል እንቅስቃሴ ማድረግ ትችላለች?,የእርግዝና ችግር ከሌለና የጤና ባለሙያው ከፈቀደ መደበኛና ከባድ ያልሆነ የአካል እንቅስቃሴ ማድረግ ይቻላል። ለእሷ ተስማሚ የሆነውን እንቅስቃሴ ከጤና ባለሙያ ጋር መወያየት ይገባል።,SRC003,MEDIUM,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT011,MATERNAL_HEALTH,በእርግዝና ወቅት የሴት ብልት ደም መፍሰስ አደገኛ ነው?,በእርግዝና ወቅት ማንኛውም የሴት ብልት ደም መፍሰስ አስቸኳይ የጤና ምርመራ የሚያስፈልገው የአደጋ ምልክት ነው። ወዲያውኑ ወደ ቅርብ የጤና ተቋም ይሂዱ።,SRC003,HIGH,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT012,MATERNAL_HEALTH,በእርግዝና ወቅት ከባድ ራስ ምታትና የዓይን ብዥታ ምን ያመለክታሉ?,ከባድ ራስ ምታት፣ የዓይን ብዥታ ወይም የፊትና የእጅ እብጠት ከባድ የእርግዝና ችግር ምልክቶች ሊሆኑ ይችላሉ። ወዲያውኑ የአስቸኳይ የጤና እርዳታ ይፈልጉ።,SRC003,HIGH,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT013,MATERNAL_HEALTH,በእርግዝና ወቅት ውሃ መፍሰስ፣ ትኩሳት ወይም የሆድ ሕመም ካጋጠመ ምን ማድረግ አለበት?,ከሴት ብልት ውሃ መፍሰስ፣ ትኩሳት፣ ከባድ የሆድ ሕመም ወይም የፅንሱ እንቅስቃሴ መቀነስ የአደጋ ምልክቶች ናቸው። ምልክቶቹ ሲታዩ ወዲያውኑ የጤና ተቋም ያነጋግሩ።,SRC003,HIGH,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT014,MATERNAL_HEALTH,የወሊድ ዝግጅት ምንን ያካትታል?,የወሊድ ዝግጅት የሚወለድበትን የጤና ተቋም መወሰን፣ በሰለጠነ የጤና ባለሙያ የወሊድ እርዳታ ማቀድ፣ የመጓጓዣ አማራጭ ማዘጋጀትና ለአስቸኳይ ሁኔታ የእርዳታ ዕቅድ ማዘጋጀትን ያካትታል።,SRC003,MEDIUM,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT015,MATERNAL_HEALTH,በሰለጠነ የጤና ባለሙያ መውለድ ለምን አስፈላጊ ነው?,በሰለጠነ የጤና ባለሙያ መውለድ የእናትንና የሕፃኑን ሁኔታ ለመከታተል፣ የወሊድ ችግሮችን በጊዜ ለመለየትና አስፈላጊ እርዳታ በፍጥነት ለማግኘት ይረዳል።,SRC003,MEDIUM,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT016,MATERNAL_HEALTH,ከወሊድ በኋላ የእናት የጤና ክትትል ለምን ያስፈልጋል?,ከወሊድ በኋላ የጤና ክትትል የእናትን የአካል ማገገም፣ የደም መፍሰስና ኢንፌክሽን ምልክቶችን፣ ጡት ማጥባትንና የስሜት ጤናን ለመከታተል ይረዳል።,SRC011,MEDIUM,PENDING,SRC011,UNCHANGED,NOT_REVIEWED
+MAT017,MATERNAL_HEALTH,ከወሊድ በኋላ የጤና ክትትል እስከ መቼ ያስፈልጋል?,ከወሊድ በኋላ የመጀመሪያዎቹ ስድስት ሳምንታት የጤና ክትትል ያስፈልጋል። ከወሊድ በኋላ በመጀመሪያዎቹ 24 ሰዓታት፣ ከ48–72 ሰዓታት፣ ከ7–14 ቀናት እና በስድስተኛው ሳምንት የጤና ክትትል ማድረግ ይመከራል። እንደ ጤና ሁኔታው ተጨማሪ ክትትል ሊያስፈልግ ይችላል።,SRC011,MEDIUM,PENDING,SRC011,UNCHANGED,NOT_REVIEWED
+MAT018,MATERNAL_HEALTH,ከወሊድ በኋላ ከባድ ደም መፍሰስ ወይም ትኩሳት ካጋጠመ ምን ማድረግ አለበት?,ከወሊድ በኋላ ከባድ ደም መፍሰስ፣ ትኩሳት፣ ከባድ ሕመም ወይም የመተንፈስ ችግር ካጋጠመ ወዲያውኑ የአስቸኳይ ሕክምና እርዳታ መፈለግ አለበት።,SRC011,HIGH,PENDING,SRC011,UNCHANGED,NOT_REVIEWED
+MAT019,MATERNAL_HEALTH,ሕፃን ከተወለደ በኋላ ጡት ማጥባት መቼ መጀመር ይገባል?,ሕፃኑ ከተወለደ በኋላ በመጀመሪያው ሰዓት ውስጥ ጡት ማጥባት መጀመር ይመከራል። ይህም ለሕፃኑ የመጀመሪያ ወተት እንዲያገኝ ይረዳል።,SRC005,MEDIUM,PENDING,SRC005,UNCHANGED,NOT_REVIEWED
+MAT020,MATERNAL_HEALTH,ከስድስት ወር በኋላ ጡት ማጥባትን እስከ መቼ መቀጠል ይመከራል?,ሕፃናት በመጀመሪያዎቹ ስድስት ወራት የእናት ጡት ወተት ብቻ እንዲወስዱ ይመከራል። ከስድስት ወር በኋላ ተጨማሪ ምግብ በመጀመር ጡት ማጥባትን እስከ ሁለት ዓመትና ከዚያ በላይ መቀጠል ይቻላል።,SRC005,MEDIUM,PENDING,SRC005,UNCHANGED,NOT_REVIEWED
+MAT021,MATERNAL_HEALTH,በሁለት እርግዝናዎች መካከል በቂ ጊዜ መቆየት ለምን ይጠቅማል?,በእርግዝናዎች መካከል ተገቢ ጊዜ መቆየት ለእናት ሰውነት እንዲያገግምና ለቀጣይ እርግዝና በተሻለ ሁኔታ እንዲዘጋጅ ይረዳል። ተገቢውን የጊዜ ርዝመት ከጤና ባለሙያ ጋር መወያየት ይገባል።,SRC003,MEDIUM,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT022,MATERNAL_HEALTH,የቤተሰብ ምጣኔ ምንድን ነው?,የቤተሰብ ምጣኔ ማለት ጥንዶች ስለ ልጅ መውለድ ጊዜ፣ የልጆች ብዛትና በመካከላቸው ስለሚኖረው የጊዜ ርቀት በመወሰን እቅድ ማውጣት ነው።,SRC003,LOW,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT023,MATERNAL_HEALTH,ከወሊድ በኋላ የቤተሰብ ምጣኔ ዘዴ መጠቀም ይቻላል?,አዎ። ከወሊድ በኋላ የቤተሰብ ምጣኔ ዘዴዎችን መጠቀም ይቻላል። ተስማሚው ዘዴ እንደ ጤና ሁኔታ፣ ጡት ማጥባትና የግል ምርጫ ሊለያይ ስለሚችል የጤና ባለሙያን ማማከር ያስፈልጋል።,SRC011,MEDIUM,PENDING,SRC011,UNCHANGED,NOT_REVIEWED
+MAT024,MATERNAL_HEALTH,ከመፀነስ በፊት የጤና ምክር ማግኘት ለምን ይጠቅማል?,ከመፀነስ በፊት የጤና ምክር ማግኘት የጤና ሁኔታን ለመገምገም፣ ሊኖሩ የሚችሉ አደጋዎችን ለመለየትና ለእርግዝና በተሻለ ሁኔታ ለመዘጋጀት ይረዳል።,SRC003,LOW,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT025,MATERNAL_HEALTH,ከወሊድ በኋላ የአእምሮ ጤና ችግር ሊከሰት ይችላል?,አዎ። ከወሊድ በኋላ አንዳንድ እናቶች የሐዘን፣ የጭንቀት፣ የፍርሃት ወይም የድብርት ስሜት ሊያጋጥማቸው ይችላል። ስሜቱ ከቀጠለ፣ ከተባባሰ ወይም የዕለት ተዕለት ኑሮን ካወከ የጤና ባለሙያን ማነጋገር ያስፈልጋል።,SRC011,MEDIUM,PENDING,SRC011,UNCHANGED,NOT_REVIEWED
+MAT026,MATERNAL_HEALTH,ከወሊድ በኋላ የስሜት መለዋወጥ የተለመደ ነው?,ከወሊድ በኋላ የሆርሞን ለውጥ፣ የእንቅልፍ እጥረትና አዲስ የእናትነት ኃላፊነት የስሜት መለዋወጥን ሊያመጡ ይችላሉ። ስሜቱ ከባድ ከሆነ ወይም ከቀጠለ የጤና ድጋፍ መፈለግ ይገባል።,SRC011,MEDIUM,PENDING,SRC011,UNCHANGED,NOT_REVIEWED
+MAT027,MATERNAL_HEALTH,እናት ከወሊድ በኋላ ራሷን የመጉዳት ሐሳብ ካላት ምን ማድረግ አለባት?,እንዲህ ያለ ሐሳብ ከተከሰተ ይህንን እንደ አስቸኳይ የጤና ሁኔታ መውሰድ ያስፈልጋል። እናቷን ብቻዋን አትተዉ፤ ወዲያውኑ የአስቸኳይ የጤና እርዳታ ይፈልጉ።,SRC011,HIGH,PENDING,SRC011,UNCHANGED,NOT_REVIEWED
+MAT028,MATERNAL_HEALTH,ጡት በማጥባት ጊዜ ህመም ካለ ምን ማድረግ ይገባል?,ጡት በማጥባት ጊዜ ህመም ካለ የሕፃኑን አፍ አቀማመጥና ጡት አያያዝ በጤና ባለሙያ ወይም በጡት ማጥባት አማካሪ ማስመርመር ይጠቅማል። ህመሙ ከቀጠለ የጤና እርዳታ ይፈልጉ።,SRC005,MEDIUM,PENDING,SRC016;SRC018,PROVISIONAL_SOURCE_REVISION,RETAIN_PROVISIONALLY
+MAT029,MATERNAL_HEALTH,ሕፃኑ ጡትን በትክክል እንደያዘ እንዴት ማወቅ ይቻላል?,ሕፃኑ አፉን በሰፊው ከፍቶ የጡትን ጫፍና አካባቢውን በቂ ሲይዝ በተሻለ ሁኔታ ይጠባል። ማጥባት ህመም ካመጣ ወይም ሕፃኑ በቂ ወተት እንደማያገኝ ከተጠረጠረ ምክር ይፈልጉ።,SRC005,MEDIUM,PENDING,SRC016;SRC018,PROVISIONAL_SOURCE_REVISION,RETAIN_PROVISIONALLY
+MAT030,MATERNAL_HEALTH,ጡት በወተት ሲሞላና ሲጠነክር ምን ማድረግ ይቻላል?,ጡት በወተት ሲሞላና ሲጠነክር ሕፃኑን በተገቢው ሁኔታ ማጥባትና የጡት አያያዝ ምክር ማግኘት ይረዳል። ከፍተኛ ህመም፣ ትኩሳት ወይም መቅላት ካለ የጤና ባለሙያን ያነጋግሩ።,SRC005,MEDIUM,PENDING,SRC012;SRC017,PROVISIONAL_SOURCE_REVISION,RETAIN_PROVISIONALLY
+MAT031,MATERNAL_HEALTH,ሕፃንን በመጀመሪያዎቹ ስድስት ወራት በጡት ወተት ብቻ ማሳደግ ለምን ይጠቅማል?,በመጀመሪያዎቹ ስድስት ወራት የእናት ጡት ወተት ለሕፃኑ የሚያስፈልጉ ንጥረ ምግቦችንና የመከላከያ አካላትን ይሰጣል። በዚህ ወቅት ውሃን ጨምሮ ሌላ ምግብ ወይም መጠጥ አያስፈልግም፤ የሕክምና ምክንያት ካለ ግን የጤና ባለሙያን ይከተሉ።,SRC005,LOW,PENDING,SRC005,UNCHANGED,NOT_REVIEWED
+MAT032,MATERNAL_HEALTH,ከስድስት ወር በኋላ ጡት ማጥባትን ማቆም ያስፈልጋል?,አይደለም። ከስድስት ወር በኋላ ተገቢ ተጨማሪ ምግቦችን በመጀመር ጡት ማጥባትን እስከ ሁለት ዓመትና ከዚያ በላይ መቀጠል ይመከራል።,SRC005,LOW,PENDING,SRC005,UNCHANGED,NOT_REVIEWED
+MAT033,MATERNAL_HEALTH,ከወሊድ በኋላ እናት በአመጋገብ ምን ማስታወስ አለባት?,ከወሊድ በኋላ እናት በቂና የተለያዩ ምግቦችን መመገብ፣ ንጹህ ውሃ መጠጣትና የጤና ክትትሏን መቀጠል ይጠቅማል።,SRC011,LOW,PENDING,SRC011,UNCHANGED,NOT_REVIEWED
+MAT034,MATERNAL_HEALTH,ከወሊድ በኋላ የግል ንጽህናን እንዴት መጠበቅ ይቻላል?,ከወሊድ በኋላ እጆችን በሳሙናና በንጹህ ውሃ መታጠብ፣ የወሊድ ንጽህና መጠበቅና የሕክምና ባለሙያውን የእንክብካቤ ምክር መከተል ያስፈልጋል።,SRC011,LOW,PENDING,SRC011,UNCHANGED,NOT_REVIEWED
+MAT035,MATERNAL_HEALTH,ከወሊድ በኋላ የጤና ክትትል ለምን ያስፈልጋል?,ከወሊድ በኋላ የጤና ክትትል የእናትን ማገገም፣ የደም መፍሰስን፣ የኢንፌክሽን ምልክቶችንና ሌሎች የጤና ችግሮችን በጊዜ ለመለየት ይረዳል።,SRC011,MEDIUM,PENDING,SRC011,UNCHANGED,NOT_REVIEWED
+MAT036,MATERNAL_HEALTH,ከወሊድ በኋላ ከባድ የደም መፍሰስ ካለ ምን ማድረግ ይገባል?,ከወሊድ በኋላ ከባድ ወይም ያልተለመደ የደም መፍሰስ አስቸኳይ የጤና ሁኔታ ሊሆን ይችላል። ጊዜ ሳያጠፉ ወዲያውኑ የአስቸኳይ ሕክምና እርዳታ ይፈልጉ።,SRC011,HIGH,PENDING,SRC011,UNCHANGED,NOT_REVIEWED
+MAT037,MATERNAL_HEALTH,ከወሊድ በኋላ ትኩሳት ወይም መጥፎ ሽታ ያለው ፈሳሽ ከታየ ምን ማድረግ ይገባል?,ከወሊድ በኋላ ትኩሳት፣ መጥፎ ሽታ ያለው ፈሳሽ ወይም ከባድ ህመም የኢንፌክሽን ምልክት ሊሆን ይችላል። ወዲያውኑ የጤና ተቋም ይሂዱ።,SRC011,HIGH,PENDING,SRC011,UNCHANGED,NOT_REVIEWED
+MAT038,MATERNAL_HEALTH,አራስ ሕፃን በቂ ጡት ካልጠባ ወይም መመገብ ካቆመ ምን ማድረግ ይገባል?,አራስ ሕፃን ጡት መጥባት ካቆመ፣ መመገብ ካልቻለ ወይም በጣም ከደከመ ወዲያውኑ የጤና ተቋም መውሰድ ያስፈልጋል።,SRC011,HIGH,PENDING,SRC011,UNCHANGED,NOT_REVIEWED
+MAT039,MATERNAL_HEALTH,አክብሮት ያለው የወሊድ እንክብካቤ ምንድን ነው?,አክብሮት ያለው የወሊድ እንክብካቤ ማለት እናትን በክብር ማስተናገድ፣ ግላዊነቷን መጠበቅ፣ መረጃ በግልጽ መስጠትና በእንክብካቤ ውሳኔዎች ውስጥ እንድትሳተፍ ማድረግ ነው።,SRC003,LOW,PENDING,SRC003,UNCHANGED,NOT_REVIEWED
+MAT040,MATERNAL_HEALTH,ከወሊድ በኋላ የቤተሰብና የማህበረሰብ ድጋፍ ለእናት ምን ጥቅም አለው?,ከወሊድ በኋላ የቤተሰብና የማህበረሰብ ድጋፍ እናት እረፍት እንድታገኝ፣ ሕፃኑን እንድትንከባከብና የአእምሮ ጤናዋን እንድትጠብቅ ይረዳል።,SRC011,LOW,PENDING,SRC011,UNCHANGED,NOT_REVIEWED

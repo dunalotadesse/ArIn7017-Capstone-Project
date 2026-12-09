@@ -1,0 +1,10 @@
+﻿faq_id,proposed_source_ids,evidence_area,support_basis,mapping_status,current_source_ids
+MAT003,SRC003;SRC015,Antenatal care,WHO antenatal care recommendations include the eight-contact model.,PROPOSED_REVIEW_REQUIRED,SRC003
+MAT009,SRC003;SRC015,Substance use and tobacco,The publication includes recommendations on substance use and tobacco exposure during pregnancy.,PROPOSED_REVIEW_REQUIRED,SRC003
+MAT010,SRC003;SRC015,Physical activity,The publication includes WHO recommendations on physical activity during pregnancy.,PROPOSED_REVIEW_REQUIRED,SRC003
+MAT014,SRC003;SRC015,Birth preparedness,The publication includes antenatal care recommendations relevant to birth and complication preparedness.,PROPOSED_REVIEW_REQUIRED,SRC003
+MAT015,SRC003;SRC015,Intrapartum care,The publication includes recommendations on care during labour and childbirth.,PROPOSED_REVIEW_REQUIRED,SRC003
+MAT016,SRC011;SRC015,Postnatal care,The publication includes maternal and newborn care recommendations for a positive postnatal experience.,PROPOSED_REVIEW_REQUIRED,SRC011
+MAT017,SRC011;SRC015,Postnatal care schedule,The publication explicitly recommends at least four postnatal care contacts and gives their timing.,PROPOSED_REVIEW_REQUIRED,SRC011
+MAT039,SRC003;SRC015,Respectful maternity care,"The publication explicitly recommends respectful maternity care, dignity, privacy, confidentiality and informed choice.",PROPOSED_REVIEW_REQUIRED,SRC003
+MAT040,SRC011;SRC015,Community and family support,The publication includes recommendations on community participation and support for maternal and newborn health.,PROPOSED_REVIEW_REQUIRED,SRC011

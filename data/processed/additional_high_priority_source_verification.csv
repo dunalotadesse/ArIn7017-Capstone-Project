@@ -1,0 +1,5 @@
+﻿candidate_source_id,faq_id,verification_decision,claim_support,evidence_location,reviewer_notes
+SRC020,MAT027,RETAIN_AS_CANDIDATE,SUPPORTED,"WHO 2022 guide, section 5.3","Supports self-harm and suicide risk, urgent medical or mental-health assessment, family safety planning, and not leaving actively suicidal women alone until risk is minimized. Strong candidate for MAT027."
+SRC021,MAT027,DO_NOT_REGISTER_YET,NOT_VERIFIED,,Bibliographic identity and exact claim support have not been confirmed. SRC020 already provides direct evidence for the main MAT027 claims.
+SRC022,NUT039,RETAIN_AS_CANDIDATE,PARTIALLY_SUPPORTED,Food allergy page: symptoms and medical help,"Supports food allergy definition, symptoms and recognition of serious reactions. UK emergency number and service instructions must not be copied into Ethiopian chatbot content."
+SRC023,NUT039,RETAIN_AS_CANDIDATE,SUPPORTED,WAO Anaphylaxis Guidance 2020,"Supports recognition of anaphylaxis and food as a potential trigger. CC BY-NC-ND licence: do not directly translate, adapt or reproduce the document without appropriate permission."

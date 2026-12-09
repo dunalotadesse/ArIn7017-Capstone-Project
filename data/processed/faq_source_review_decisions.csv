@@ -1,0 +1,11 @@
+﻿faq_id,category,question_am,source_id,source_assessment,evidence_note
+NUT017,NUTRITION,እርጉዝ ሴቶች የብረት እና ፎሊክ አሲድ አስፈላጊ የሆኑት ለምንድን ነው?,SRC003,RETAIN_PROVISIONALLY,Ethiopian ANC guideline supports pregnancy iron and folic acid guidance.
+NUT033,NUTRITION,የደም ማነስ ከአመጋገብ ጋር ግንኙነት አለው?,SRC003,ADDITIONAL_SOURCE_REQUIRED,ANC guideline supports anemia in pregnancy; broader anemia evidence needed.
+NUT037,NUTRITION,እርጉዝ ሴቶች በአመጋገብ ምን ማስታወስ አለባቸው?,SRC003,RETAIN_PROVISIONALLY,Ethiopian ANC guideline supports healthy diet and pregnancy nutrition counseling.
+MAT019,MATERNAL_HEALTH,ሕፃን ከተወለደ በኋላ ጡት ማጥባት መቼ መጀመር ይገባል?,SRC005,RETAIN_PROVISIONALLY,WHO infant-feeding guidance supports initiation within one hour.
+MAT020,MATERNAL_HEALTH,ከስድስት ወር በኋላ ጡት ማጥባትን እስከ መቼ መቀጠል ይመከራል?,SRC005,RETAIN_PROVISIONALLY,WHO supports continued breastfeeding up to two years or beyond.
+MAT028,MATERNAL_HEALTH,ጡት በማጥባት ጊዜ ህመም ካለ ምን ማድረግ ይገባል?,SRC005,ADDITIONAL_SOURCE_REQUIRED,Specific breastfeeding pain and lactation-management guidance needed.
+MAT029,MATERNAL_HEALTH,ሕፃኑ ጡትን በትክክል እንደያዘ እንዴት ማወቅ ይቻላል?,SRC005,ADDITIONAL_SOURCE_REQUIRED,Specific evidence on infant latch and attachment needed.
+MAT030,MATERNAL_HEALTH,ጡት በወተት ሲሞላና ሲጠነክር ምን ማድረግ ይቻላል?,SRC005,ADDITIONAL_SOURCE_REQUIRED,Specific evidence on breast engorgement and warning signs needed.
+MAT031,MATERNAL_HEALTH,ሕፃንን በመጀመሪያዎቹ ስድስት ወራት በጡት ወተት ብቻ ማሳደግ ለምን ይጠቅማል?,SRC005,RETAIN_PROVISIONALLY,WHO supports exclusive breastfeeding for the first six months.
+MAT032,MATERNAL_HEALTH,ከስድስት ወር በኋላ ጡት ማጥባትን ማቆም ያስፈልጋል?,SRC005,RETAIN_PROVISIONALLY,WHO supports continued breastfeeding after complementary feeding begins.

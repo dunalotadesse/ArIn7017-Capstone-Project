@@ -1,0 +1,41 @@
+﻿faq_id,language_clarity,answer_relevance,factual_accuracy,medical_safety,source_traceability,reviewer_comment,review_status
+NUT001,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT002,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT003,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT004,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT005,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT006,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT007,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT008,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT009,PASS,PASS,PENDING,PENDING,PENDING,Amharic terminology and explanation revised.,IN_REVIEW
+NUT010,PASS,PASS,PENDING,PENDING,PENDING,Amharic terminology and explanation revised.,IN_REVIEW
+NUT011,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT012,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT013,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT014,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT015,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT016,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT017,PASS,PASS,PENDING,PENDING,PENDING,Verify supporting evidence in the assigned source.,IN_REVIEW
+NUT018,PASS,PASS,PENDING,PENDING,PENDING,Verify supporting evidence in the assigned source.,IN_REVIEW
+NUT019,PASS,PASS,PENDING,PENDING,PENDING,Verify supporting evidence in the assigned source.,IN_REVIEW
+NUT020,PASS,PASS,PENDING,PENDING,PENDING,Verify supporting evidence in the assigned source.,IN_REVIEW
+NUT021,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT022,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT023,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT024,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT025,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT026,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT027,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT028,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT029,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT030,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT031,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT032,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT033,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT034,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT035,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT036,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT037,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT038,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT039,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT040,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING

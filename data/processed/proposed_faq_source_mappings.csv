@@ -1,0 +1,5 @@
+﻿faq_id,current_source_id,proposed_source_ids,reason,mapping_status
+MAT028,SRC005,SRC016;SRC018,WHO breastfeeding counselling and early newborn-care guidance address breastfeeding difficulties and nipple pain.,PROPOSED_REVIEW_REQUIRED
+MAT029,SRC005,SRC016;SRC018,WHO guidance provides practical positioning and attachment support.,PROPOSED_REVIEW_REQUIRED
+MAT030,SRC005,SRC012;SRC017,Ethiopian postnatal-care materials discuss engorgement and mastitis; clinical and currency review required.,PROPOSED_REVIEW_REQUIRED
+NUT033,SRC003,SRC014,WHO anemia fact sheet covers nutritional and non-nutritional causes.,PROPOSED_REVIEW_REQUIRED

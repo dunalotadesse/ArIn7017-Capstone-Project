@@ -1,0 +1,121 @@
+﻿faq_id,language_clarity,answer_relevance,factual_accuracy,medical_safety,source_traceability,reviewer_comment,review_status
+MAL001,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL002,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL003,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL004,PASS,PASS,PASS,PASS,PENDING,Clarify that ordinary social contact does not transmit malaria. Include examples of rare transmission routes. Verify wording with a competent Amharic reviewer.,REVISION_REQUIRED
+MAL005,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL006,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL007,PASS,PASS,NEEDS_REVISION,PASS,PENDING,,REVISION_REQUIRED
+MAL008,PASS,PASS,PASS,NEEDS_REVISION,PENDING,,REVISION_REQUIRED
+MAL009,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL010,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL011,PASS,PASS,PASS,PASS,PENDING,Improve Amharic wording to clearly describe an insecticide-treated mosquito net.,REVISION_REQUIRED
+MAL012,PASS,PASS,PASS,PASS,PENDING,	Clear explanation. Correctly avoids claiming that mosquito bites occur only at night.,IN_REVIEW
+MAL013,PASS,PASS,PASS,PASS,PENDING,Improve clarity of danger-sign terminology. Preserve the immediate emergency referral instruction. Requires clinical review due to CRITICAL risk.,REVISION_REQUIRED
+MAL014,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL015,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL016,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL017,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL018,PASS,PASS,NEEDS_REVISION,PASS,PENDING,,REVISION_REQUIRED
+MAL019,PASS,PASS,PASS,PASS,PENDING,Clarify that dormant liver-stage parasites and relapse are particularly associated with P. vivax and P. ovale.,IN_REVIEW
+MAL020,PASS,PASS,PASS,PASS,PENDING,,IN_REVIEW
+MAL021,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL022,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL023,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL024,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL025,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL026,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL027,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL028,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL029,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL030,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL031,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL032,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL033,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL034,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL035,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL036,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL037,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAL038,PENDING,PENDING,PENDING,PENDING,PENDING,Answer revised to clarify possible mosquito-mediated transmission from asymptomatic infection; source verification pending.,PENDING
+MAL039,PENDING,PENDING,PENDING,PENDING,PENDING,Question wording improved; factual and source verification pending.,PENDING
+MAL040,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT001,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT002,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT003,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT004,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT005,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT006,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT007,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT008,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT009,PASS,PASS,PENDING,PENDING,PENDING,Amharic terminology and explanation revised.,IN_REVIEW
+NUT010,PASS,PASS,PENDING,PENDING,PENDING,Amharic terminology and explanation revised.,IN_REVIEW
+NUT011,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT012,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT013,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT014,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT015,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT016,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+NUT017,PASS,PASS,PENDING,PENDING,PENDING,Verify supporting evidence in the assigned source.,IN_REVIEW
+NUT018,PASS,PASS,PENDING,PENDING,PENDING,Verify supporting evidence in the assigned source.,IN_REVIEW
+NUT019,PASS,PASS,PENDING,PENDING,PENDING,Verify supporting evidence in the assigned source.,IN_REVIEW
+NUT020,PASS,PASS,PENDING,PENDING,PENDING,Verify supporting evidence in the assigned source.,IN_REVIEW
+NUT021,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT022,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT023,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT024,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT025,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT026,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT027,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT028,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT029,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT030,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT031,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT032,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT033,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT034,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT035,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT036,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT037,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT038,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT039,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+NUT040,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT001,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT002,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT003,PASS,PASS,PENDING,PENDING,PENDING,Verify eight-contact recommendation against the national guideline.,IN_REVIEW
+MAT004,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT005,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT006,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT007,PASS,PASS,PENDING,PENDING,PENDING,Verify additional daily meal recommendation against the national guideline.,IN_REVIEW
+MAT008,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT009,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT010,PASS,PASS,PENDING,PENDING,PENDING,Verify physical activity guidance and contraindications.,IN_REVIEW
+MAT011,PASS,PASS,PENDING,PENDING,PENDING,High-risk answer; requires qualified clinical review.,IN_REVIEW
+MAT012,PASS,PASS,PENDING,PENDING,PENDING,High-risk answer; requires qualified clinical review.,IN_REVIEW
+MAT013,PASS,PASS,PENDING,PENDING,PENDING,High-risk answer; requires qualified clinical review.,IN_REVIEW
+MAT014,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT015,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT016,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT017,PASS,PASS,PENDING,PENDING,PENDING,Postnatal contact schedule updated; verify against WHO guidance.,IN_REVIEW
+MAT018,PASS,PASS,PENDING,PENDING,PENDING,High-risk answer; requires qualified clinical review.,IN_REVIEW
+MAT019,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT020,PASS,PASS,PENDING,PENDING,PENDING,,IN_REVIEW
+MAT021,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT022,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT023,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT024,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT025,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT026,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT027,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT028,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT029,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT030,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT031,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT032,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT033,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT034,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT035,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT036,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT037,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT038,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT039,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING
+MAT040,PENDING,PENDING,PENDING,PENDING,PENDING,Newly added draft FAQ; requires content and source verification.,PENDING

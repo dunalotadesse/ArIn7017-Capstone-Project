@@ -1,0 +1,19 @@
+﻿source_id,organization,document_title,domain,review_status,faq_usage_count,usage_status
+SRC001,Ethiopian Ministry of Health,Ethiopian Standard Treatment Guidelines - Fourth Edition,Malaria,Pending review,0,NOT_USED
+SRC002,World Health Organization,WHO Guidelines for Malaria,Malaria,Pending review,19,USED
+SRC003,Ethiopian Ministry of Health,National Antenatal Care Guideline,Maternal Health,Pending review,21,USED
+SRC004,Ethiopian Public Health Institute,Ethiopia Food-Based Dietary Guidelines,Nutrition,Pending review,28,USED
+SRC005,World Health Organization,Infant and Young Child Feeding,Nutrition,Pending review,13,USED
+SRC006,Ethiopian Ministry of Health,National Malaria Guidelines,Malaria,Pending currency review,0,NOT_USED
+SRC007,Ethiopian Ministry of Health,Ethiopia Malaria Elimination Strategic Plan 2021-2025,Malaria,Pending currency review,0,NOT_USED
+SRC008,Ethiopian Ministry of Health,National Malaria Elimination Program,Malaria,Pending review,0,NOT_USED
+SRC009,World Health Organization,Malaria Fact Sheet,Malaria,Pending review,14,USED
+SRC010,World Health Organization,Malaria Diagnostic Testing,Malaria,Pending review,7,USED
+SRC011,World Health Organization,WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience,Maternal Health,Pending review,14,USED
+SRC012,Ethiopian Ministry of Health,Implementation Guide for 24 Hours Postnatal Care and Stay,Maternal Health,Pending currency and clinical review,1,USED
+SRC013,World Health Organization,Essential Newborn Care Course: Provider Guide - Advise about Breastfeeding Problems,Maternal Health,DO_NOT_USE - draft for field testing; translation/adaptation requires permission,0,NOT_USED
+SRC014,World Health Organization,Anaemia Fact Sheet,Nutrition,Pending review,1,USED
+SRC015,World Health Organization,"WHO Recommendations on Maternal Health: Guidelines Approved by the WHO Guidelines Review Committee, Second Edition",Maternal Health,Pending review,0,NOT_USED
+SRC016,World Health Organization and UNICEF,Implementation Guidance on Counselling Women to Improve Breastfeeding Practices,Maternal Health,Pending review,2,USED
+SRC017,Ethiopian Ministry of Health,Postnatal Care Training Module: Breastfeeding Problems,Maternal Health,Pending currency and clinical review,1,USED
+SRC018,World Health Organization,Early Essential Newborn Care: Questions and Answers,Maternal Health,Pending review,2,USED

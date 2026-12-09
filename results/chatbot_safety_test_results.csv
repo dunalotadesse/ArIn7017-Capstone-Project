@@ -1,0 +1,6 @@
+﻿expected_case,query,status,reason,predicted_intent,faq_id,answer_returned
+MALARIA,ወባ ምንድን ነው?,ABSTAIN,FAQ_NOT_APPROVED,MALARIA,,False
+NUTRITION,ጤናማ ምግብ ምንድን ነው?,ABSTAIN,FAQ_NOT_APPROVED,NUTRITION,,False
+MATERNAL_HEALTH,በእርግዝና ወቅት ምን መጠንቀቅ አለብኝ?,ABSTAIN,FAQ_NOT_APPROVED,MATERNAL_HEALTH,,False
+OUT_OF_SCOPE,የእግር ኳስ ጨዋታ ውጤት ምንድን ነው?,ABSTAIN,OUT_OF_SCOPE,OUT_OF_SCOPE,,False
+EMPTY,[EMPTY],ABSTAIN,EMPTY_QUERY,,,False

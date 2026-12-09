@@ -1,0 +1,8 @@
+{
+    "model_name": "intfloat/multilingual-e5-small",
+    "embedding_dimension": 384,
+    "document_text": "question_am + answer_am",
+    "document_prefix": "passage: ",
+    "query_prefix": "query: ",
+    "normalized_embeddings": true
+}

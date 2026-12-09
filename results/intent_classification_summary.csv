@@ -1,0 +1,2 @@
+﻿model,evaluation,total_queries,accuracy,macro_precision,macro_recall,macro_f1,mean_fold_accuracy,std_fold_accuracy,mean_fold_macro_f1,std_fold_macro_f1
+TF-IDF + Logistic Regression,Five-fold out-of-fold,1080,0.85,0.8433119329864888,0.8617187499999999,0.8505145291679876,0.85,0.03963676813519259,0.8508278744427704,0.033132781245399985
