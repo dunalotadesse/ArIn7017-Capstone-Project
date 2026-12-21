@@ -112,13 +112,52 @@ class ChatbotEngine:
                 confidence
             )
 
-        # Step 4: Category consistency
-        if best["category"] != self.CATEGORY_MAP[intent]:
-            return self._abstain(
-                "CATEGORY_MISMATCH",
-                intent,
-                confidence
-            )
+        # Step 4: Conservative category-aware routing
+        classifier_intent = intent
+        classifier_category = self.CATEGORY_MAP[intent]
+        retrieval_category = best["category"]
+
+        routing_margin_threshold = 0.003
+
+        if retrieval_category != classifier_category:
+
+            # Compare the top retrieval candidate with the strongest
+            # candidate belonging to the classifier-predicted category.
+            competing_scores = [
+                float(candidate["similarity_score"])
+                for candidate in results
+                if candidate["category"] == classifier_category
+            ]
+
+            if not competing_scores:
+                return self._abstain(
+                    "CATEGORY_MISMATCH",
+                    classifier_intent,
+                    confidence
+                )
+
+            competing_score = max(competing_scores)
+            retrieval_advantage = float(score) - competing_score
+
+            # Resolve disagreement only when retrieval has a sufficient
+            # advantage and the retrieved category is recognized.
+            reverse_category_map = {
+                category: mapped_intent
+                for mapped_intent, category in self.CATEGORY_MAP.items()
+            }
+
+            if (
+                retrieval_advantage >= routing_margin_threshold
+                and retrieval_category in reverse_category_map
+            ):
+                intent = reverse_category_map[retrieval_category]
+
+            else:
+                return self._abstain(
+                    "CATEGORY_MISMATCH",
+                    classifier_intent,
+                    confidence
+                )
 
         # Step 5: FAQ approval gate
         if str(best["review_status"]).strip().upper() != "APPROVED":

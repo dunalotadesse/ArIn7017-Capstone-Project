@@ -1,0 +1,3 @@
+﻿faq_id,queries,baseline_R1,candidate_R1,baseline_MRR,candidate_MRR
+NUT012,8,50.0,62.5,75.0,81.25
+MAT008,8,25.0,50.0,50.0,65.67460317460318

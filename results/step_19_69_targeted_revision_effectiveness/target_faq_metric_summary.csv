@@ -1,0 +1,4 @@
+﻿faq_id,query_count,original_mean_rank,revised_mean_rank,mean_rank_improvement,original_Recall@1,revised_Recall@1,original_Recall@3,revised_Recall@3,original_Recall@10,revised_Recall@10,original_MRR@10,revised_MRR@10,original_nDCG@5,revised_nDCG@5
+MAL019,8,1.0,1.0,0.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0
+MAL035,8,3.125,1.0,2.125,0.0,100.0,75.0,100.0,100.0,100.0,39.58333333333333,100.0,45.6831095982161,100.0
+MAT020,8,5.375,1.75,3.625,0.0,37.5,25.0,100.0,100.0,100.0,21.577380952380953,66.66666666666666,27.55477715678095,75.29648767857287

@@ -1,0 +1,12 @@
+﻿faq_id,old_question_am,new_question_am,answer_am_unchanged,source_id,review_status_before,revision_type,revision_timestamp
+NUT032,የሕፃናትን እድገት በመደበኛነት መከታተል ለምን ያስፈልጋል?,የሕፃናትን ክብደትና የአካል እድገት በየጊዜው መለካትና መመዝገብ ለምን ያስፈልጋል?,True,SRC004,APPROVED,RESEARCHER_RETRIEVAL_CLARITY_REVISION,2026-12-18T17:29:19
+NUT033,የደም ማነስ ከአመጋገብ ጋር ግንኙነት አለው?,የደም ማነስ በብረት፣ በፎሌት ወይም በቫይታሚን B12 እጥረት ሊከሰት ይችላል?,True,SRC014,APPROVED,RESEARCHER_RETRIEVAL_CLARITY_REVISION,2026-12-18T17:29:19
+NUT029,የህፃናት እድገትን በአመጋገብ እንዴት መደገፍ ይቻላል?,ለሕፃናት ጤናማ እድገት የሚያግዙ ምግቦችንና የአመጋገብ ልምዶችን እንዴት መምረጥ ይቻላል?,True,SRC005,APPROVED,RESEARCHER_RETRIEVAL_CLARITY_REVISION,2026-12-18T17:29:19
+NUT035,ጨውን ከመጠን በላይ መጠቀም ምን ጉዳት አለው?,ጨውን ከሚመከረው መጠን በላይ መመገብ በጤና ላይ ምን ተፅዕኖ አለው?,True,SRC004,APPROVED,RESEARCHER_RETRIEVAL_CLARITY_REVISION,2026-12-18T17:29:19
+NUT036,ከመጠን በላይ ስኳር ያላቸው መጠጦችን መጠጣት ምን ችግር ያመጣል?,በስኳር የበለጸጉ መጠጦችን በብዛት መጠጣት በጤና ላይ ምን ተፅዕኖ አለው?,True,SRC004,APPROVED,RESEARCHER_RETRIEVAL_CLARITY_REVISION,2026-12-18T17:29:19
+NUT037,እርጉዝ ሴቶች በአመጋገብ ምን ማስታወስ አለባቸው?,ነፍሰ ጡር ሴት በእርግዝና ወቅት ስለ አመጋገቧ ምን ማስታወስ አለባት?,True,SRC003,APPROVED,RESEARCHER_RETRIEVAL_CLARITY_REVISION,2026-12-18T17:29:19
+NUT038,ጡት የምታጠባ እናት በአመጋገብ ምን ማስታወስ አለባት?,ጡት በምታጠባበት ወቅት እናት ስለ አመጋገቧ ምን ማስታወስ አለባት?,True,SRC005,APPROVED,RESEARCHER_RETRIEVAL_CLARITY_REVISION,2026-12-18T17:29:19
+NUT039,የምግብ አለርጂ ምንድን ነው?,አንድ ሰው የተወሰነ ምግብ ሲመገብ የሰውነት መከላከያ ሥርዓቱ ከመጠን በላይ ምላሽ መስጠት ምን ይባላል?,True,SRC004,APPROVED,RESEARCHER_RETRIEVAL_CLARITY_REVISION,2026-12-18T17:29:19
+MAT020,ለሕፃን በመጀመሪያዎቹ ስድስት ወራት ምን ዓይነት አመጋገብ ይመከራል?,ሕፃን ከተወለደ እስከ ስድስት ወር ድረስ ምን ዓይነት አመጋገብ ማግኘት አለበት?,True,SRC005,APPROVED,RESEARCHER_RETRIEVAL_CLARITY_REVISION,2026-12-18T17:29:19
+MAL003,ወባ እንዴት ይተላለፋል?,የወባ ተውሳክ ከተበከለች ሴት አኖፌሌስ ትንኝ ወደ ሰው እንዴት ይተላለፋል?,True,SRC009,APPROVED,RESEARCHER_RETRIEVAL_CLARITY_REVISION,2026-12-18T17:29:19
+MAL004,ወባ ከሰው ወደ ሰው ይተላለፋል?,ወባ በመጨባበጥ፣ በመተቃቀፍ ወይም አብሮ በመመገብ ከሰው ወደ ሰው ሊተላለፍ ይችላል?,True,SRC009,APPROVED,RESEARCHER_RETRIEVAL_CLARITY_REVISION,2026-12-18T17:29:19

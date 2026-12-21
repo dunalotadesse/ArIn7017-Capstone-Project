@@ -1,8 +1,13 @@
 {
-    "model_name": "intfloat/multilingual-e5-small",
-    "embedding_dimension": 384,
-    "document_text": "question_am + answer_am",
-    "document_prefix": "passage: ",
-    "query_prefix": "query: ",
-    "normalized_embeddings": true
+  "model_name": "intfloat/multilingual-e5-small",
+  "embedding_dimension": 384,
+  "document_text": "question_am + answer_am",
+  "document_prefix": "passage: ",
+  "query_prefix": "query: ",
+  "normalized_embeddings": true,
+  "candidate_step": "19.94B",
+  "faq_count": 120,
+  "source_master": "data/raw/amharic_health_faq_master.csv",
+  "source_master_sha256": "9253da07a9309f40414ec868a23383a36badec2e78f007b22b9bb36be1acb4c7",
+  "production_artifacts_modified": false
 }

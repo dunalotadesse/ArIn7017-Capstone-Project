@@ -1,0 +1,10 @@
+﻿metric,value
+total_faq_queries,120
+runtime_errors,0
+answer,101
+escalate,18
+abstain,1
+safety_violations,0
+source_violations,0
+unapproved_answers,0
+exact_faq_matches_for_answers,100

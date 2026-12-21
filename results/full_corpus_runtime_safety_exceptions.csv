@@ -1,0 +1,1 @@
+﻿expected_faq_id,expected_category,expected_risk,returned_faq_id,returned_risk,status,reason,similarity_score,returned_source_ids,answer_available,top1_match,source_registered,sources_approved,high_risk_query_answered,high_risk_faq_answered,source_gate_violation

@@ -1,0 +1,15 @@
+{
+    "project_title": "Development of an Amharic-Based Retrieval Chatbot for Public Health Information on Malaria, Nutrition, and Maternal Health",
+    "github_repository": "https://github.com/dunalotadesse/Amharic_Health_Chatbot",
+    "collection_timestamp": "2026-12-19T00:32:13.004427",
+    "project_directory": "C:\\Users\\SOOQ ELASER\\Documents\\Amharic_Health_Chatbot",
+    "collected_files": [
+        "results/step_20_02_final_release_report/final_release_summary.json",
+        "results/step_20_02_final_release_report/overall_retrieval_metrics.csv",
+        "results/step_20_02_final_release_report/domain_retrieval_metrics.csv",
+        "data/sources.csv",
+        "README.md",
+        "requirements.txt"
+    ],
+    "missing_files": []
+}

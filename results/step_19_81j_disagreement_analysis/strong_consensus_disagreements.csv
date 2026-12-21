@@ -1,0 +1,1 @@
+﻿row_index,query,predicted_intent,confidence,classifier_category,retrieval_category,top1_faq_id,top1_score,top5_categories,top5_category_consensus,category_disagreement,proposed_rerouting_eligible,query_id,expected_faq_id,expected_category,query_type,scope,top1_faq_correct,retrieval_category_correct

@@ -1,0 +1,49 @@
+version,query_id,query_am,baseline_rank,candidate_rank,baseline_top1,candidate_top1
+ORIGINAL,NUT012_P01,ሕፃን ከተወለደ በኋላ ጡት መቼ መጥባት አለበት?,1,1,NUT012,NUT012
+ORIGINAL,NUT012_P02,አዲስ የተወለደ ሕፃን ጡት ማጥባት መቼ መጀመር ይገባል?,2,2,MAT019,MAT019
+ORIGINAL,NUT012_P03,ከወሊድ በኋላ የመጀመሪያው ጡት ማጥባት መቼ መሆን አለበት?,1,1,NUT012,NUT012
+ORIGINAL,NUT012_P04,ልጅ ከተወለደ በኋላ በስንት ሰዓት ውስጥ ጡት መጥባት አለበት?,1,1,NUT012,NUT012
+ORIGINAL,NUT012_P05,የመጀመሪያውን ጡት ማጥባት ለምን አትዘግዩት?,2,2,MAT019,MAT019
+ORIGINAL,NUT012_P06,አዲስ ለተወለደ ሕፃን ጡት ማጥባት መቼ ይጀመራል?,2,2,MAT019,MAT019
+ORIGINAL,NUT012_P07,ከተወለደ በኋላ ሕፃኑን ወዲያውኑ ጡት ማጥባት ይመከራል?,1,1,NUT012,NUT012
+ORIGINAL,NUT012_P08,የጡት ማጥባት መጀመሪያ ጊዜ ስንት ነው?,2,2,MAT019,MAT019
+OPTION_1_FIRST_BREASTFEED,NUT012_P01,ሕፃን ከተወለደ በኋላ ጡት መቼ መጥባት አለበት?,1,1,NUT012,NUT012
+OPTION_1_FIRST_BREASTFEED,NUT012_P02,አዲስ የተወለደ ሕፃን ጡት ማጥባት መቼ መጀመር ይገባል?,2,2,MAT019,MAT019
+OPTION_1_FIRST_BREASTFEED,NUT012_P03,ከወሊድ በኋላ የመጀመሪያው ጡት ማጥባት መቼ መሆን አለበት?,1,1,NUT012,NUT012
+OPTION_1_FIRST_BREASTFEED,NUT012_P04,ልጅ ከተወለደ በኋላ በስንት ሰዓት ውስጥ ጡት መጥባት አለበት?,1,1,NUT012,NUT012
+OPTION_1_FIRST_BREASTFEED,NUT012_P05,የመጀመሪያውን ጡት ማጥባት ለምን አትዘግዩት?,2,1,MAT019,NUT012
+OPTION_1_FIRST_BREASTFEED,NUT012_P06,አዲስ ለተወለደ ሕፃን ጡት ማጥባት መቼ ይጀመራል?,2,2,MAT019,MAT019
+OPTION_1_FIRST_BREASTFEED,NUT012_P07,ከተወለደ በኋላ ሕፃኑን ወዲያውኑ ጡት ማጥባት ይመከራል?,1,1,NUT012,NUT012
+OPTION_1_FIRST_BREASTFEED,NUT012_P08,የጡት ማጥባት መጀመሪያ ጊዜ ስንት ነው?,2,2,MAT019,MAT019
+OPTION_2_FIRST_HOUR,NUT012_P01,ሕፃን ከተወለደ በኋላ ጡት መቼ መጥባት አለበት?,1,1,NUT012,NUT012
+OPTION_2_FIRST_HOUR,NUT012_P02,አዲስ የተወለደ ሕፃን ጡት ማጥባት መቼ መጀመር ይገባል?,2,2,MAT019,MAT019
+OPTION_2_FIRST_HOUR,NUT012_P03,ከወሊድ በኋላ የመጀመሪያው ጡት ማጥባት መቼ መሆን አለበት?,1,2,NUT012,MAT019
+OPTION_2_FIRST_HOUR,NUT012_P04,ልጅ ከተወለደ በኋላ በስንት ሰዓት ውስጥ ጡት መጥባት አለበት?,1,1,NUT012,NUT012
+OPTION_2_FIRST_HOUR,NUT012_P05,የመጀመሪያውን ጡት ማጥባት ለምን አትዘግዩት?,2,1,MAT019,NUT012
+OPTION_2_FIRST_HOUR,NUT012_P06,አዲስ ለተወለደ ሕፃን ጡት ማጥባት መቼ ይጀመራል?,2,2,MAT019,MAT019
+OPTION_2_FIRST_HOUR,NUT012_P07,ከተወለደ በኋላ ሕፃኑን ወዲያውኑ ጡት ማጥባት ይመከራል?,1,1,NUT012,NUT012
+OPTION_2_FIRST_HOUR,NUT012_P08,የጡት ማጥባት መጀመሪያ ጊዜ ስንት ነው?,2,2,MAT019,MAT019
+OPTION_3_WHEN_TO_START,NUT012_P01,ሕፃን ከተወለደ በኋላ ጡት መቼ መጥባት አለበት?,1,1,NUT012,NUT012
+OPTION_3_WHEN_TO_START,NUT012_P02,አዲስ የተወለደ ሕፃን ጡት ማጥባት መቼ መጀመር ይገባል?,2,2,MAT019,MAT019
+OPTION_3_WHEN_TO_START,NUT012_P03,ከወሊድ በኋላ የመጀመሪያው ጡት ማጥባት መቼ መሆን አለበት?,1,1,NUT012,NUT012
+OPTION_3_WHEN_TO_START,NUT012_P04,ልጅ ከተወለደ በኋላ በስንት ሰዓት ውስጥ ጡት መጥባት አለበት?,1,1,NUT012,NUT012
+OPTION_3_WHEN_TO_START,NUT012_P05,የመጀመሪያውን ጡት ማጥባት ለምን አትዘግዩት?,2,2,MAT019,MAT019
+OPTION_3_WHEN_TO_START,NUT012_P06,አዲስ ለተወለደ ሕፃን ጡት ማጥባት መቼ ይጀመራል?,2,2,MAT019,MAT019
+OPTION_3_WHEN_TO_START,NUT012_P07,ከተወለደ በኋላ ሕፃኑን ወዲያውኑ ጡት ማጥባት ይመከራል?,1,1,NUT012,NUT012
+OPTION_3_WHEN_TO_START,NUT012_P08,የጡት ማጥባት መጀመሪያ ጊዜ ስንት ነው?,2,2,MAT019,MAT019
+OPTION_4_NEWBORN_TIMING,NUT012_P01,ሕፃን ከተወለደ በኋላ ጡት መቼ መጥባት አለበት?,1,1,NUT012,NUT012
+OPTION_4_NEWBORN_TIMING,NUT012_P02,አዲስ የተወለደ ሕፃን ጡት ማጥባት መቼ መጀመር ይገባል?,2,2,MAT019,MAT019
+OPTION_4_NEWBORN_TIMING,NUT012_P03,ከወሊድ በኋላ የመጀመሪያው ጡት ማጥባት መቼ መሆን አለበት?,1,2,NUT012,MAT019
+OPTION_4_NEWBORN_TIMING,NUT012_P04,ልጅ ከተወለደ በኋላ በስንት ሰዓት ውስጥ ጡት መጥባት አለበት?,1,1,NUT012,NUT012
+OPTION_4_NEWBORN_TIMING,NUT012_P05,የመጀመሪያውን ጡት ማጥባት ለምን አትዘግዩት?,2,3,MAT019,MAT019
+OPTION_4_NEWBORN_TIMING,NUT012_P06,አዲስ ለተወለደ ሕፃን ጡት ማጥባት መቼ ይጀመራል?,2,1,MAT019,NUT012
+OPTION_4_NEWBORN_TIMING,NUT012_P07,ከተወለደ በኋላ ሕፃኑን ወዲያውኑ ጡት ማጥባት ይመከራል?,1,1,NUT012,NUT012
+OPTION_4_NEWBORN_TIMING,NUT012_P08,የጡት ማጥባት መጀመሪያ ጊዜ ስንት ነው?,2,2,MAT019,MAT019
+OPTION_5_IMMEDIATE_INITIATION,NUT012_P01,ሕፃን ከተወለደ በኋላ ጡት መቼ መጥባት አለበት?,1,1,NUT012,NUT012
+OPTION_5_IMMEDIATE_INITIATION,NUT012_P02,አዲስ የተወለደ ሕፃን ጡት ማጥባት መቼ መጀመር ይገባል?,2,2,MAT019,MAT019
+OPTION_5_IMMEDIATE_INITIATION,NUT012_P03,ከወሊድ በኋላ የመጀመሪያው ጡት ማጥባት መቼ መሆን አለበት?,1,2,NUT012,MAT019
+OPTION_5_IMMEDIATE_INITIATION,NUT012_P04,ልጅ ከተወለደ በኋላ በስንት ሰዓት ውስጥ ጡት መጥባት አለበት?,1,1,NUT012,NUT012
+OPTION_5_IMMEDIATE_INITIATION,NUT012_P05,የመጀመሪያውን ጡት ማጥባት ለምን አትዘግዩት?,2,2,MAT019,MAT019
+OPTION_5_IMMEDIATE_INITIATION,NUT012_P06,አዲስ ለተወለደ ሕፃን ጡት ማጥባት መቼ ይጀመራል?,2,2,MAT019,MAT019
+OPTION_5_IMMEDIATE_INITIATION,NUT012_P07,ከተወለደ በኋላ ሕፃኑን ወዲያውኑ ጡት ማጥባት ይመከራል?,1,1,NUT012,NUT012
+OPTION_5_IMMEDIATE_INITIATION,NUT012_P08,የጡት ማጥባት መጀመሪያ ጊዜ ስንት ነው?,2,2,MAT019,MAT019

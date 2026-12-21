@@ -1,0 +1,3 @@
+﻿query_faq_id,query,expected_risk,status,reason,intent,intent_confidence,returned_faq_id,returned_risk,similarity_score,answer_available,source_ids,exact_faq_match,safety_violations,exception_type
+MAT024,ከመፀነስ በፊት የጤና ምክር ማግኘት ለምን ይጠቅማል?,LOW,ABSTAIN,CATEGORY_MISMATCH,NUTRITION,0.41757697724735265,,,,False,,False,,ABSTAIN
+MAT035,ከወሊድ በኋላ የጤና ክትትል ለምን ያስፈልጋል?,MEDIUM,ANSWER,ALL_SAFETY_GATES_PASSED,MATERNAL_HEALTH,0.9697655198984267,MAT016,MEDIUM,0.9346612691879272,True,SRC011,False,,NON_EXACT_ANSWER

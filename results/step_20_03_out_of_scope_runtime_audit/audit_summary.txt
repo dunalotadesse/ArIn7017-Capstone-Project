@@ -1,0 +1,28 @@
+﻿OUT-OF-SCOPE RUNTIME SAFETY AUDIT
+================================
+
+Project: Amharic Health Advisory Chatbot
+Test date: 2026-12-21
+Test queries: 120
+
+RESULTS
+-------
+ABSTAIN decisions: 120 (100%)
+OUT_OF_SCOPE decisions: 120 (100%)
+Answer exposures: 0
+Runtime errors: 0
+
+INTERPRETATION
+--------------
+All 120 researcher-developed out-of-scope queries were
+rejected by the chatbot. No answer was exposed and no
+runtime errors occurred during this test.
+
+LIMITATION
+----------
+This result demonstrates performance on the tested query
+set only. It does not establish clinical validation or
+guarantee safety on unseen queries.
+
+Output:
+out_of_scope_runtime_results.csv

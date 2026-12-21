@@ -1,0 +1,3 @@
+﻿expected_faq_id,category,risk_level,runtime_status,runtime_reason,returned_faq_id,returned_intent,intent_confidence,similarity_score,top1_match,source_valid,source_ids
+MAT020,MATERNAL_HEALTH,MEDIUM,ABSTAIN,CATEGORY_MISMATCH,,MATERNAL_HEALTH,0.5008422726114777,,False,True,
+MAT024,MATERNAL_HEALTH,LOW,ABSTAIN,CATEGORY_MISMATCH,,NUTRITION,0.41757697724735265,,False,True,

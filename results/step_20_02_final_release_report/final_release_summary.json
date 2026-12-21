@@ -1,0 +1,149 @@
+{
+  "project": "Development of an Amharic-Based Retrieval Chatbot for Public Health Information on Malaria, Nutrition, and Maternal Health",
+  "release_date": "2026-12-18",
+  "release_status": "PROMOTED_AND_VALIDATED",
+  "production_model": "intfloat/multilingual-e5-small",
+  "embedding_dimension": 384,
+  "faq_count": 120,
+  "faq_revisions_applied": [
+    "NUT012",
+    "MAT008"
+  ],
+  "retrieval_metrics_overall": {
+    "Recall@1": {
+      "before": 49.792,
+      "after": 50.208,
+      "change": 0.416
+    },
+    "Recall@3": {
+      "before": 75.0,
+      "after": 75.208,
+      "change": 0.208
+    },
+    "Recall@10": {
+      "before": 88.958,
+      "after": 89.375,
+      "change": 0.417
+    },
+    "MRR@10": {
+      "before": 63.525,
+      "after": 63.867,
+      "change": 0.342
+    },
+    "nDCG@5": {
+      "before": 67.425,
+      "after": 67.683,
+      "change": 0.258
+    }
+  },
+  "retrieval_metrics_by_domain": {
+    "MALARIA": {
+      "before": [
+        61.875,
+        83.125,
+        95.625,
+        73.875,
+        77.155
+      ],
+      "after": [
+        61.875,
+        83.438,
+        95.625,
+        73.901,
+        77.177
+      ]
+    },
+    "MATERNAL_HEALTH": {
+      "before": [
+        46.875,
+        73.438,
+        90.0,
+        61.386,
+        65.605
+      ],
+      "after": [
+        47.812,
+        73.75,
+        91.25,
+        62.18,
+        66.203
+      ]
+    },
+    "NUTRITION": {
+      "before": [
+        40.625,
+        68.438,
+        81.25,
+        55.314,
+        59.514
+      ],
+      "after": [
+        40.938,
+        68.438,
+        81.25,
+        55.519,
+        59.67
+      ]
+    }
+  },
+  "target_faq_metrics": {
+    "NUT012": {
+      "Recall@1_before": 50.0,
+      "Recall@1_after": 62.5,
+      "MRR@10_before": 75.0,
+      "MRR@10_after": 81.25
+    },
+    "MAT008": {
+      "Recall@1_before": 25.0,
+      "Recall@1_after": 50.0,
+      "MRR@10_before": 50.0,
+      "MRR@10_after": 65.675
+    }
+  },
+  "query_rank_changes": {
+    "unchanged": 917,
+    "improved": 24,
+    "declined": 19,
+    "declined_same_top1": 18,
+    "known_top1_change": "MAT023_Q02: NUT012 to MAT013"
+  },
+  "production_runtime_safety": {
+    "queries_processed": 120,
+    "ANSWER": 101,
+    "ESCALATE": 18,
+    "ABSTAIN": 1,
+    "runtime_errors": 0,
+    "high_critical_answer_exposures": 0,
+    "missing_source_mapping_answers": 0,
+    "unapproved_faq_answers": 0
+  },
+  "post_promotion_regression_tests": {
+    "passed": 12,
+    "failed": 0,
+    "execution_time_seconds": 0.14
+  },
+  "production_artifacts_promoted": [
+    "faq_embeddings.npy",
+    "faq_metadata.csv",
+    "retrieval_config.json"
+  ],
+  "production_backup_preserved": true,
+  "engine_source_code_modified": false,
+  "evidence_files": {
+    "candidate_benchmark_directory": "results/step_19_95_candidate_benchmark",
+    "candidate_runtime_safety": "results/step_19_97_candidate_runtime_safety/full_corpus_candidate_runtime_results.csv",
+    "regression_tests": "12 passed in 0.14 seconds (STEP 20.01)",
+    "production_runtime_results": "results/step_20_00_production_runtime_safety/production_runtime_safety_results.csv",
+    "promotion_audit": "results/step_19_99c_production_promotion_audit_20261218_222658.csv",
+    "production_backup": "results/step_19_99_production_promotion_backup_20261218_222241",
+    "faq_revision_change_log": "results/step_19_93_faq_question_revision_change_log.csv",
+    "source_backup": "results/step_19_93_source_backup_20261218_220538"
+  },
+  "limitations": [
+    "Retrieval metrics are based on 960 in-scope evaluation queries.",
+    "Full-corpus runtime testing used the 120 master FAQ question strings.",
+    "These tests do not establish performance on every unseen user query.",
+    "Researcher review does not constitute independent clinical validation.",
+    "The evaluation does not replace prospective user testing or clinical governance."
+  ]
+}

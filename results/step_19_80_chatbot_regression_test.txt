@@ -1,0 +1,11 @@
+STEP 19.80 — CHATBOT REGRESSION TEST
+=================================================================
+
+COMMAND: python -m pytest -q tests
+
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                             [100%][0m
+[32m[32m[1m12 passed[0m[32m in 0.09s[0m[0m
+
+STDERR:
+
+RETURN CODE: 0
