@@ -223,8 +223,6 @@ Its safety principles include:
 
 ### Clinical approval status
 
-**Clinical approval is pending.**
-
 The current application must remain a development and research prototype. Successful software tests do not authorize public clinical deployment.
 
 ## 10. Project Structure
