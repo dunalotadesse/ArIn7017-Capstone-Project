@@ -8,7 +8,7 @@ This project develops an Amharic-language, retrieval-based chatbot for providing
 - Nutrition
 - Maternal health
 
-The system uses a curated Amharic FAQ knowledge base, machine-learning-based intent classification, and semantic information retrieval to identify relevant health information.
+The system uses a curated Amharic FAQ knowledge base, machine-learning-based intent classification, and hybrid information retrieval combining BM25 lexical retrieval with multilingual E5 semantic embeddings to identify relevant health information.
 
 The chatbot is designed for general health education. It is not intended to diagnose medical conditions, prescribe medication, or replace professional healthcare services.
 
@@ -20,6 +20,7 @@ The chatbot is designed for general health education. It is not intended to diag
 - Implement semantic retrieval using multilingual sentence embeddings.
 - Integrate retrieval and classification into a chatbot application.
 - Implement safety controls, source traceability, and answer abstention.
+- Evaluate the chatbot using a constructed query dataset, retrieval metrics, classification metrics, and automated software tests.
 - Evaluate retrieval performance, classification performance, and application safety.
 
 ## 3. Technologies and Tools
@@ -41,9 +42,7 @@ The chatbot is designed for general health education. It is not intended to diag
 
 ## 4. System Architecture
 
-The chatbot follows a hybrid retrieval-based architecture integrating lexical retrieval, multilingual semantic retrieval, intent classification, and safety validation.
-
-The processing pipeline consists of the following stages:
+The chatbot follows a retrieval-based architecture.
 
 1. The user submits a question in Amharic.
 2. The intent classification component identifies the predicted query category.
@@ -90,11 +89,7 @@ A separate evaluation dataset contains 1,080 unique queries:
 | Out-of-scope queries | 120 |
 | **Total** | **1,080** |
 
-The in-scope queries cover the three health domains, with 320 queries per domain. The evaluation dataset is organized into five folds, each containing 216 queries.
-
-The FAQ knowledge base and evaluation dataset serve different purposes: the FAQ records provide the chatbot's retrieval knowledge, while the evaluation queries are used to assess retrieval performance.
-
-Original FAQ records and production artifacts are maintained separately from proposed revisions and evaluation files.
+A separate evaluation dataset contains 1,080 constructed queries: 960 in-scope queries and 120 out-of-scope queries. The in-scope queries are distributed equally across the three health domains, with 320 queries per domain. The dataset contains 120 unique in-scope query groups, each represented by eight paraphrases. Five-fold evaluation was conducted using group-based splitting to prevent paraphrases from the same group appearing across different folds.
 
 ## 6. Machine Learning and Retrieval Evaluation
 
@@ -110,7 +105,19 @@ Four retrieval approaches were evaluated:
 | MRR@10 | 49.61% | 50.43% | **62.21%** | 59.91% |
 | nDCG@5 | 52.66% | 53.66% | **65.94%** | 63.32% |
 
-The multilingual E5 model achieved the strongest overall retrieval performance.
+In the initial retrieval model comparison, multilingual E5 achieved the strongest overall performance across the reported retrieval metrics. The final chatbot implementation uses a hybrid retrieval approach combining BM25 and E5 through Reciprocal Rank Fusion (RRF). The choice of the final architecture should not be interpreted as evidence that the hybrid approach outperformed standalone E5 in the initial comparison.
+
+Following revisions to two FAQ questions (NUT012 and MAT008), the final retrieval release was evaluated against the previous release.
+
+|Metric	| Before (%)	| After (%)	|
+|---:|---:|---:|
+|Recall@1	| 49.792	| 50.208	|
+|Recall@3	| 75.000	| 75.208	|
+|Recall@10	| 88.958	| 89.375	|
+|MRR@10	| 63.525	| 63.867	|
+|nDCG@5	| 67.425	| 67.683	|
+
+The revisions produced small improvements across all reported metrics. These results represent a release comparison.
 
 ### Intent classification
 
@@ -128,7 +135,8 @@ These classification metrics were obtained through five-fold evaluation. The fin
 - Retrieval evaluation used the complete 120-FAQ knowledge base.
 - The reported E5 similarity threshold of 0.875 is provisional and is not a calibrated probability.
 - The threshold was evaluated on the same dataset used for its selection.
-- Independent external clinical validation has not been completed.
+- The multilingual E5 model was pretrained and used to generate embeddings; it was not fine-tuned on the project-specific Amharic public-health dataset.
+- Retrieval performance may vary with Amharic dialects, spelling variations, code-switching, unseen queries, and changes to the FAQ knowledge base.
 
 ## 7. Application Installation and Execution
 
@@ -202,7 +210,7 @@ The tests cover:
 - Missing answers
 - Successful passage through all safety gates
 
-These results demonstrate software-level test success, not clinical accuracy or medical safety certification.
+Automated tests evaluate the implemented software logic and safety-control behavior using predefined test cases. They do not establish the clinical correctness, completeness, or effectiveness of the chatbot's responses.
 
 ## 9. Medical Safety and Ethical Considerations
 
@@ -222,11 +230,7 @@ Its safety principles include:
 
 **Clinical approval is pending.**
 
-All 120 FAQ records currently have pending review status. High-priority clinical reviews also remain pending.
-
-The source register contains candidate sources that have not received clinical approval.
-
-Consequently, the current application must remain a development and research prototype. Successful software tests do not authorize public clinical deployment.
+The current application must remain a development and research prototype. Successful software tests do not authorize public clinical deployment.
 
 ## 10. Project Structure
 
@@ -291,6 +295,7 @@ Amharic_Health_Chatbot/
 | Public deployment | Not approved |
 
 ## 12. Conclusion
+
 This project demonstrates the development of an Amharic-based hybrid retrieval chatbot for public health information, integrating intent classification, BM25 lexical retrieval, multilingual E5 semantic embeddings, Reciprocal Rank Fusion, source traceability, and safety controls.
 
 Four retrieval approaches were evaluated, with the multilingual E5 model achieving the strongest performance in the initial comparison. The final production release demonstrated modest improvements across the five reported retrieval metrics following two validated FAQ question revisions.
