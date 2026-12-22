@@ -8,7 +8,7 @@ This project develops an Amharic-language, retrieval-based chatbot for providing
 - Nutrition
 - Maternal health
 
-The system uses a curated Amharic FAQ knowledge base, machine-learning-based intent classification, and hybrid information retrieval combining BM25 lexical retrieval with multilingual E5 semantic embeddings to identify relevant health information.
+The system uses a curated Amharic FAQ knowledge base, machine-learning-based intent classification, and multilingual E5 semantic retrieval to identify relevant health information.
 
 The chatbot is designed for general health education. It is not intended to diagnose medical conditions, prescribe medication, or replace professional healthcare services.
 
@@ -43,16 +43,14 @@ The chatbot is designed for general health education. It is not intended to diag
 ## 4. System Architecture
 
 The chatbot follows a retrieval-based architecture.
-
 1. The user submits a question in Amharic.
 2. The intent classification component identifies the predicted query category.
-3. BM25 performs lexical retrieval, while the multilingual E5 model generates semantic embeddings and retrieves relevant FAQ records.
-4. Reciprocal Rank Fusion (RRF) combines the lexical and semantic retrieval rankings.
-5. Retrieval similarity and category consistency are evaluated.
-6. FAQ approval status and answer availability are verified.
-7. Source mappings and source approval status are checked.
-8. Risk level and safety conditions are evaluated.
-9. The chatbot provides an approved answer, escalates the query, or abstains when the required conditions are not satisfied.
+3. The multilingual E5 model generates a semantic embedding of the query and retrieves relevant FAQ records from the knowledge base.
+4. Retrieval similarity and category consistency are evaluated.
+5. FAQ approval status and answer availability are verified.
+6. Source mappings and source approval status are checked.
+7. Risk level and safety conditions are evaluated.
+8. The chatbot provides an approved answer, escalates the query, or abstains when the required conditions are not satisfied.
 
 The architecture incorporates safety gates to reduce the risk of displaying unapproved, unsupported, or inappropriate health information.
 
@@ -81,16 +79,13 @@ A source register and FAQ-to-source mapping files support source traceability an
 
 ### Evaluation dataset
 
-A separate evaluation dataset contains 1,080 unique queries:
-
 | Query category | Number |
 |---|---:|
 | In-scope queries | 960 |
 | Out-of-scope queries | 120 |
 | **Total** | **1,080** |
 
-A separate evaluation dataset contains 1,080 constructed queries: 960 in-scope queries and 120 out-of-scope queries. The in-scope queries are distributed equally across the three health domains, with 320 queries per domain. The dataset contains 120 unique in-scope query groups, each represented by eight paraphrases. Five-fold evaluation was conducted using group-based splitting to prevent paraphrases from the same group appearing across different folds.
-
+A separate evaluation dataset contains 1,080 unique constructed queries: 960 in-scope queries and 120 out-of-scope queries. The 960 in-scope queries are distributed equally across the three health domains, with 320 queries per domain. They comprise 120 unique FAQ query groups, each represented by eight paraphrases. Five-fold evaluation used group-based splitting to prevent paraphrases from the same group from appearing across different folds.
 ## 6. Machine Learning and Retrieval Evaluation
 
 ### Retrieval model comparison
@@ -105,7 +100,7 @@ Four retrieval approaches were evaluated:
 | MRR@10 | 49.61% | 50.43% | **62.21%** | 59.91% |
 | nDCG@5 | 52.66% | 53.66% | **65.94%** | 63.32% |
 
-In the initial retrieval model comparison, multilingual E5 achieved the strongest overall performance across the reported retrieval metrics. The final chatbot implementation uses a hybrid retrieval approach combining BM25 and E5 through Reciprocal Rank Fusion (RRF). The choice of the final architecture should not be interpreted as evidence that the hybrid approach outperformed standalone E5 in the initial comparison.
+In the initial retrieval model comparison, multilingual E5 achieved the strongest overall performance across all five reported retrieval metrics. Although BM25 and hybrid BM25–E5 retrieval using Reciprocal Rank Fusion (RRF) were also evaluated, the production chatbot implements E5-based semantic retrieval. The experimental comparison therefore demonstrates the relative performance of alternative retrieval approaches rather than indicating that all evaluated approaches are integrated into the deployed application.
 
 Following revisions to two FAQ questions (NUT012 and MAT008), the final retrieval release was evaluated against the previous release.
 
@@ -296,9 +291,9 @@ Amharic_Health_Chatbot/
 
 ## 12. Conclusion
 
-This project demonstrates the development of an Amharic-based hybrid retrieval chatbot for public health information, integrating intent classification, BM25 lexical retrieval, multilingual E5 semantic embeddings, Reciprocal Rank Fusion, source traceability, and safety controls.
+This project demonstrates the development of an Amharic-based retrieval chatbot for public health information, integrating machine-learning-based intent classification, multilingual E5 semantic retrieval, source traceability, and safety controls.
 
-Four retrieval approaches were evaluated, with the multilingual E5 model achieving the strongest performance in the initial comparison. The final production release demonstrated modest improvements across the five reported retrieval metrics following two validated FAQ question revisions.
+Four retrieval approaches were evaluated: TF-IDF, BM25, multilingual E5, and hybrid BM25–E5 retrieval using Reciprocal Rank Fusion. Multilingual E5 achieved the strongest performance in the initial comparative evaluation. The final production application implements E5-based semantic retrieval. The subsequent release comparison demonstrated modest improvements across the five reported retrieval metrics following two FAQ question revisions.
 
 The project also incorporates automated software testing and safety validation. However, retrieval performance and successful software testing do not establish clinical effectiveness or medical safety.
 
