@@ -8,7 +8,7 @@ This project develops an Amharic-language, retrieval-based chatbot for providing
 - Nutrition
 - Maternal health
 
-The system uses a curated Amharic FAQ knowledge base, machine-learning-based intent classification, and semantic information retrieval to identify relevant health information.
+The system uses a curated Amharic FAQ knowledge base, machine-learning-based intent classification, and multilingual E5 semantic retrieval to identify relevant health information.
 
 The chatbot is designed for general health education. It is not intended to diagnose medical conditions, prescribe medication, or replace professional healthcare services.
 
@@ -20,6 +20,7 @@ The chatbot is designed for general health education. It is not intended to diag
 - Implement semantic retrieval using multilingual sentence embeddings.
 - Integrate retrieval and classification into a chatbot application.
 - Implement safety controls, source traceability, and answer abstention.
+- Evaluate the chatbot using a constructed query dataset, retrieval metrics, classification metrics, and automated software tests.
 - Evaluate retrieval performance, classification performance, and application safety.
 
 ## 3. Technologies and Tools
@@ -42,21 +43,20 @@ The chatbot is designed for general health education. It is not intended to diag
 ## 4. System Architecture
 
 The chatbot follows a retrieval-based architecture.
+1. The user submits a question in Amharic.
+2. The intent classification component identifies the predicted query category.
+3. The multilingual E5 model generates a semantic embedding of the query and retrieves relevant FAQ records from the knowledge base.
+4. Retrieval similarity and category consistency are evaluated.
+5. FAQ approval status and answer availability are verified.
+6. Source mappings and source approval status are checked.
+7. Risk level and safety conditions are evaluated.
+8. The chatbot provides an approved answer, escalates the query, or abstains when the required conditions are not satisfied.
 
-1. User submits an Amharic question.
-2. The intent classifier identifies the predicted category.
-3. The E5 retrieval model retrieves relevant FAQ records.
-4. Similarity and category consistency are checked.
-5. FAQ approval status is verified.
-6. Source mappings and source approval are checked.
-7. Risk level and answer availability are evaluated.
-8. The system provides an answer, escalates, or abstains.
-
-The system includes safety gates to prevent unapproved FAQ answers and unsupported information from being displayed.
+The architecture incorporates safety gates to reduce the risk of displaying unapproved, unsupported, or inappropriate health information.
 
 ## 5. Knowledge Base and Data Sources
 
-The master FAQ dataset contains 120 records:
+The chatbot uses a curated Amharic public-health FAQ knowledge base containing 120 records across three health domains.
 
 | Domain | FAQ records |
 |---|---:|
@@ -65,7 +65,7 @@ The master FAQ dataset contains 120 records:
 | Maternal health | 40 |
 | **Total** | **120** |
 
-Each FAQ includes:
+Each FAQ record contains:
 
 - FAQ identifier
 - Health category
@@ -75,10 +75,17 @@ Each FAQ includes:
 - Risk level
 - Review status
 
-A source register and FAQ-to-source mapping files support source traceability.
+A source register and FAQ-to-source mapping files support source traceability and verification of the information associated with individual FAQ records.
 
-Original FAQ records are preserved. Proposed revisions are maintained separately for review.
+### Evaluation dataset
 
+| Query category | Number |
+|---|---:|
+| In-scope queries | 960 |
+| Out-of-scope queries | 120 |
+| **Total** | **1,080** |
+
+A separate evaluation dataset contains 1,080 unique constructed queries: 960 in-scope queries and 120 out-of-scope queries. The 960 in-scope queries are distributed equally across the three health domains, with 320 queries per domain. They comprise 120 unique FAQ query groups, each represented by eight paraphrases. Five-fold evaluation used group-based splitting to prevent paraphrases from the same group from appearing across different folds.
 ## 6. Machine Learning and Retrieval Evaluation
 
 ### Retrieval model comparison
@@ -93,7 +100,19 @@ Four retrieval approaches were evaluated:
 | MRR@10 | 49.61% | 50.43% | **62.21%** | 59.91% |
 | nDCG@5 | 52.66% | 53.66% | **65.94%** | 63.32% |
 
-The multilingual E5 model achieved the strongest overall retrieval performance.
+In the initial retrieval model comparison, multilingual E5 achieved the strongest overall performance across all five reported retrieval metrics. Although BM25 and hybrid BM25–E5 retrieval using Reciprocal Rank Fusion (RRF) were also evaluated, the production chatbot implements E5-based semantic retrieval. The experimental comparison therefore demonstrates the relative performance of alternative retrieval approaches rather than indicating that all evaluated approaches are integrated into the deployed application.
+
+Following revisions to two FAQ questions (NUT012 and MAT008), the final retrieval release was evaluated against the previous release.
+
+|Metric	| Before (%)	| After (%)	|
+|---:|---:|---:|
+|Recall@1	| 49.792	| 50.208	|
+|Recall@3	| 75.000	| 75.208	|
+|Recall@10	| 88.958	| 89.375	|
+|MRR@10	| 63.525	| 63.867	|
+|nDCG@5	| 67.425	| 67.683	|
+
+The revisions produced small improvements across all reported metrics. These results represent a release comparison.
 
 ### Intent classification
 
@@ -111,7 +130,8 @@ These classification metrics were obtained through five-fold evaluation. The fin
 - Retrieval evaluation used the complete 120-FAQ knowledge base.
 - The reported E5 similarity threshold of 0.875 is provisional and is not a calibrated probability.
 - The threshold was evaluated on the same dataset used for its selection.
-- Independent external clinical validation has not been completed.
+- The multilingual E5 model was pretrained and used to generate embeddings; it was not fine-tuned on the project-specific Amharic public-health dataset.
+- Retrieval performance may vary with Amharic dialects, spelling variations, code-switching, unseen queries, and changes to the FAQ knowledge base.
 
 ## 7. Application Installation and Execution
 
@@ -185,7 +205,7 @@ The tests cover:
 - Missing answers
 - Successful passage through all safety gates
 
-These results demonstrate software-level test success, not clinical accuracy or medical safety certification.
+Automated tests evaluate the implemented software logic and safety-control behavior using predefined test cases. They do not establish the clinical correctness, completeness, or effectiveness of the chatbot's responses.
 
 ## 9. Medical Safety and Ethical Considerations
 
@@ -203,13 +223,7 @@ Its safety principles include:
 
 ### Clinical approval status
 
-**Clinical approval is pending.**
-
-All 120 FAQ records currently have pending review status. High-priority clinical reviews also remain pending.
-
-The source register contains candidate sources that have not received clinical approval.
-
-Consequently, the current application must remain a development and research prototype. Successful software tests do not authorize public clinical deployment.
+The current application must remain a development and research prototype. Successful software tests do not authorize public clinical deployment.
 
 ## 10. Project Structure
 
@@ -275,15 +289,17 @@ Amharic_Health_Chatbot/
 
 ## 12. Conclusion
 
-This project demonstrates the development of an Amharic retrieval-based public-health chatbot integrating intent classification, multilingual semantic retrieval, source traceability, and safety controls.
+This project demonstrates the development of an Amharic-based retrieval chatbot for public health information, integrating machine-learning-based intent classification, multilingual E5 semantic retrieval, source traceability, and safety controls.
 
-The multilingual E5 model achieved the best retrieval results among the evaluated approaches.
+Four retrieval approaches were evaluated: TF-IDF, BM25, multilingual E5, and hybrid BM25–E5 retrieval using Reciprocal Rank Fusion. Multilingual E5 achieved the strongest performance in the initial comparative evaluation. The final production application implements E5-based semantic retrieval. The subsequent release comparison demonstrated modest improvements across the five reported retrieval metrics following two FAQ question revisions.
 
-Further work is required in clinical review, FAQ quality assurance, independent evaluation, and validation across Amharic language variations before the system can be considered for public deployment.
+The project also incorporates automated software testing and safety validation. However, retrieval performance and successful software testing do not establish clinical effectiveness or medical safety.
+
+Further work is required in independent clinical review, FAQ quality assurance, external evaluation, and assessment of Amharic dialect and spelling variations. Public clinical deployment should remain conditional on appropriate clinical approval and governance.
 
 ---
 
-**Project type:** MSc Artificial Intelligence / Natural Language Processing Research Project
+**Project type:** Natural Language Processing  Project
 
 **Primary language:** Amharic
 
